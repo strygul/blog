@@ -1,3 +1,4 @@
+import type { ImageMetadata } from 'astro';
 import teawareCollectionHero from './assets/tea/my-teaware-collection/hero.png';
 import tastingNotesHero from './assets/tea/tasting-notes/hero.webp';
 
@@ -38,7 +39,16 @@ export const PAGE_INDEX_SUBTITLES = {
 	ballet: 'Notes from the stalls.',
 } as const;
 
-export const TEA_CATEGORIES = [
+export interface TeaCategory {
+	slug: string;
+	title: string;
+	tag: string;
+	description: string;
+	fixedHero?: ImageMetadata;
+	blendHero?: boolean;
+}
+
+export const TEA_CATEGORIES: readonly TeaCategory[] = [
 	{
 		slug: 'yixing',
 		title: 'Yixing',
@@ -74,7 +84,6 @@ export const TEA_CATEGORIES = [
 		tag: 'Tasting Notes',
 		description: 'What I taste and how it changes from one infusion to the next.',
 		fixedHero: tastingNotesHero,
+		blendHero: true,
 	},
-] as const;
-
-export type TeaCategory = (typeof TEA_CATEGORIES)[number];
+];

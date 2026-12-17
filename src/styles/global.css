@@ -113,6 +113,11 @@ img {
 	height: auto;
 	border-radius: 8px;
 }
+.tea-hero--blend {
+	/* Bring the almost-white paper to white before blending it with the page. */
+	filter: brightness(1.004);
+	mix-blend-mode: multiply;
+}
 code {
 	padding: 2px 5px;
 	background-color: rgb(var(--gray-light));

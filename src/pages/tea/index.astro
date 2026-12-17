@@ -27,6 +27,7 @@ const categoryCards = TEA_CATEGORIES.map((category) => {
 		heroImage: category.fixedHero ?? latestPost.data.heroImage,
 		heroImageSrc: category.fixedHero ? undefined : latestPost.data.heroImageSrc,
 		heroImageMaxHeight: category.fixedHero ? undefined : latestPost.data.heroImageMaxHeight,
+		blendHero: category.blendHero,
 	};
 }).sort((a, b) => b.pubDate.valueOf() - a.pubDate.valueOf());
 ---

@@ -13,6 +13,7 @@ export interface TeaCardItem {
 	heroImage?: TeaPostData['heroImage'];
 	heroImageSrc?: string;
 	heroImageMaxHeight?: number;
+	blendHero?: boolean;
 }
 
 interface Props {
@@ -42,7 +43,10 @@ const { items } = Astro.props;
 							height={360}
 							src={item.heroImage}
 							alt=""
-							class:list={[item.heroImageMaxHeight != null && 'post-list-hero--capped']}
+							class:list={[
+								item.heroImageMaxHeight != null && 'post-list-hero--capped',
+								item.blendHero && 'tea-hero--blend',
+							]}
 							style={
 								item.heroImageMaxHeight != null
 									? {
