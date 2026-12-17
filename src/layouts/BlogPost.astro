@@ -38,6 +38,7 @@ const {
 	showHero = true,
 	socialImageSrc,
 } = Astro.props;
+const isTastingNote = 'tasting' in Astro.props && Boolean(Astro.props.tasting);
 // category is now an array, check if it includes 'Tea'
 const categories = Array.isArray(category) ? category : [category];
 
@@ -147,6 +148,16 @@ const structuredData =
 			.title h1 {
 				margin: 0 0 0.5em 0;
 			}
+			main.tasting-post {
+				padding-top: clamp(0.75rem, 4vw, 2.5rem);
+			}
+			.tasting-post .title {
+				padding: 0.5em 0 0;
+			}
+			.tasting-post .title h1 {
+				font-size: clamp(2rem, 5vw, 2.4em);
+				text-wrap: balance;
+			}
 			.date {
 				margin-bottom: 0.5em;
 				color: rgb(var(--gray));
@@ -159,7 +170,7 @@ const structuredData =
 
 	<body>
 		<Header />
-		<main>
+		<main class:list={[isTastingNote && 'tasting-post']}>
 			<article>
 				{
 					showHero && heroImage && (
@@ -201,6 +212,7 @@ const structuredData =
 				<div class="prose">
 					<div class="title">
 						<div class="date">
+							{isTastingNote && 'Tasted '}
 							<FormattedDate date={pubDate} />
 							{
 								updatedDate && (

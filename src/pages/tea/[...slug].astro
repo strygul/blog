@@ -1,6 +1,7 @@
 ---
 import { type CollectionEntry, getCollection, render } from 'astro:content';
 import TeaCategoryPage from '../../components/TeaCategoryPage.astro';
+import TeaTastingNote from '../../components/TeaTastingNote.astro';
 import { TEA_CATEGORIES, type TeaCategory } from '../../consts';
 import BlogPost from '../../layouts/BlogPost.astro';
 
@@ -45,7 +46,13 @@ const Content = post ? (await render(post)).Content : undefined;
 			{...post.data}
 			showHero={post.data.showHero ?? !post.data.category.includes('My Teaware Collection')}
 		>
-			<Content />
+			{post.data.tasting ? (
+				<TeaTastingNote tasting={post.data.tasting}>
+					<Content />
+				</TeaTastingNote>
+			) : (
+				<Content />
+			)}
 		</BlogPost>
 	) : category ? (
 		<TeaCategoryPage category={category} posts={posts} />

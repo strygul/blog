@@ -1,4 +1,5 @@
 import teawareCollectionHero from './assets/tea/my-teaware-collection/hero.png';
+import tastingNotesHero from './assets/tea/tasting-notes/hero.webp';
 
 // Place any global data in this file.
 // You can import this data from anywhere in your site by using the `import` keyword.
@@ -12,7 +13,7 @@ export const PAGE_DESCRIPTIONS = {
 	blogIndex:
 		'Archive of blog posts: writing, tech, and longer-form notes from Iev Strygul.',
 	teaIndex:
-		'Articles on Chinese tea, Yixing zisha, factory-era teapots, seals, and clay—by a collector in Copenhagen.',
+		'Tea tasting notes and articles on Chinese tea, Yixing clay, and factory-era teapots by a collector in Copenhagen.',
 	godIsDeadIndex:
 		'Essays on software engineering, artificial intelligence, and what changes when craft, judgment, and meaning meet automation.',
 	categoriesIndex: 'Browse posts by category: tea, teapots, software, and other topics from Iev Strygul’s blog.',
@@ -66,6 +67,13 @@ export const TEA_CATEGORIES = [
 		tag: 'My Teaware Collection',
 		description: 'My personal collection of teaware',
 		fixedHero: teawareCollectionHero,
+	},
+	{
+		slug: 'tasting-notes',
+		title: 'Tasting Notes',
+		tag: 'Tasting Notes',
+		description: 'What I taste and how it changes from one infusion to the next.',
+		fixedHero: tastingNotesHero,
 	},
 ] as const;
 

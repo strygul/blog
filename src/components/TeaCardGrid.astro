@@ -8,6 +8,7 @@ type TeaPostData = CollectionEntry<'tea'>['data'];
 export interface TeaCardItem {
 	href: string;
 	title: string;
+	description?: string;
 	pubDate: Date;
 	heroImage?: TeaPostData['heroImage'];
 	heroImageSrc?: string;
@@ -24,7 +25,7 @@ const { items } = Astro.props;
 <ul>
 	{
 		items.map((item) => (
-			<li>
+			<li class:list={[item.description && 'card-with-summary']}>
 				<a href={item.href}>
 					{item.heroImageSrc ? (
 						<img
@@ -59,6 +60,7 @@ const { items } = Astro.props;
 					<p class="date">
 						<FormattedDate date={item.pubDate} />
 					</p>
+					{item.description && <p class="summary">{item.description}</p>}
 				</a>
 			</li>
 		))
@@ -119,6 +121,28 @@ const { items } = Astro.props;
 	.date {
 		margin: 0;
 		color: rgb(var(--gray));
+	}
+	ul li.card-with-summary {
+		text-align: left;
+	}
+	ul li.card-with-summary a {
+		padding: 1.15rem 1.35rem;
+		background: white;
+		border: 1px solid rgb(var(--gray-light));
+		border-radius: 12px;
+	}
+	ul li.card-with-summary .title {
+		font-size: 1.45rem;
+		line-height: 1.2;
+	}
+	.card-with-summary .date {
+		margin-top: 0.3rem;
+		font-size: 0.85em;
+	}
+	.summary {
+		margin: 0.55rem 0 0;
+		color: rgb(var(--gray-dark));
+		line-height: 1.5;
 	}
 	ul li a:hover .title,
 	ul li a:hover .date {

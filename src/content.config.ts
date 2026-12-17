@@ -42,6 +42,17 @@ const tea = defineCollection({
 			heroImageSrc: z.string().startsWith('/').optional(),
 			heroImageMaxHeight: z.number().positive().optional(),
 			showHero: z.boolean().optional(),
+		tasting: z
+			.object({
+				vendor: z.string().min(1),
+				type: z.string().min(1),
+				region: z.string().min(1),
+				harvest: z.string().min(1),
+				rating: z.number().min(0).max(5).multipleOf(0.5),
+				vendorNotes: z.string().min(1).optional(),
+				vendorUrl: z.string().url().optional(),
+			})
+			.optional(),
 		}),
 });
 
