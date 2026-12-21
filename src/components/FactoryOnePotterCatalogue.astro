@@ -80,7 +80,7 @@ const searchUrl = (name: string, terms: string) => `https://www.google.com/searc
                     <a class="photo-link" href={seal.src} target="_blank" aria-label={`Open seal impression: ${seal.caption}`}>
                       <img src={seal.src} width={seal.width} height={seal.height} alt={`Seal impression: ${seal.caption}`} loading="lazy" decoding="async" />
                     </a>
-                    <figcaption>{seal.caption}<small><a href={seal.source} target="_blank" rel="noopener noreferrer">Archive page</a></small></figcaption>
+                    <figcaption>{seal.caption}<small>{seal.archiveName && <span lang="zh-Hant">Archive spelling: {seal.archiveName} · </span>}<a href={seal.source} target="_blank" rel="noopener noreferrer">Archive page</a></small></figcaption>
                   </figure>
                 ))}
               </div>

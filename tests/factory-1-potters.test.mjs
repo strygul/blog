@@ -38,13 +38,15 @@ test('Astro page is listed in Yixing and contains the full register, hero and fi
 
 test('seal impressions are stored locally and render collapsed', () => {
   const pictured = data.potters.filter(p => p.seals.length);
-  assert.equal(pictured.length, 238);
+  assert.equal(pictured.length, 245);
   for (const seal of pictured.flatMap(p => p.seals)) {
     assert.ok(existsSync(new URL(`../public${seal.src}`, import.meta.url)), `Missing seal file ${seal.src}`);
     assert.match(seal.source, /^https:\/\/signet\.teapotway\.com\//);
     assert.ok(seal.caption && seal.width && seal.height);
   }
-  assert.equal((article.match(/<details class="potter-seals"/g) || []).length, 238);
+  assert.equal((article.match(/<details class="potter-seals"/g) || []).length, 245);
   assert.doesNotMatch(article, /<details class="potter-seals"[^>]*\sopen/);
+  assert.equal(pictured.flatMap(p => p.seals).filter(s => s.archiveName).length, 14);
+  assert.match(article, /Archive spelling: 徐玲豔/);
   assert.match(article, /<option value="seals"[^>]*>With seal impressions<\/option>/);
 });
