@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 
@@ -34,4 +34,17 @@ test('Astro page is listed in Yixing and contains the full register, hero and fi
   for (const attr of ['data-search','data-evidence','data-edition','data-more','data-status']) assert.match(article, new RegExp(attr));
   assert.match(article, /<option value="photos"[^>]*>With photographs<\/option>/);
   assert.match(article, /<option value="dated"[^>]*>Dated historical evidence<\/option>/);
+});
+
+test('seal impressions are stored locally and render collapsed', () => {
+  const pictured = data.potters.filter(p => p.seals.length);
+  assert.equal(pictured.length, 238);
+  for (const seal of pictured.flatMap(p => p.seals)) {
+    assert.ok(existsSync(new URL(`../public${seal.src}`, import.meta.url)), `Missing seal file ${seal.src}`);
+    assert.match(seal.source, /^https:\/\/signet\.teapotway\.com\//);
+    assert.ok(seal.caption && seal.width && seal.height);
+  }
+  assert.equal((article.match(/<details class="potter-seals"/g) || []).length, 238);
+  assert.doesNotMatch(article, /<details class="potter-seals"[^>]*\sopen/);
+  assert.match(article, /<option value="seals"[^>]*>With seal impressions<\/option>/);
 });

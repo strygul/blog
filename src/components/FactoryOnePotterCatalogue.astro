@@ -29,6 +29,7 @@ const searchUrl = (name: string, terms: string) => `https://www.google.com/searc
       <select data-evidence>
         <option value="all">All entries</option>
         <option value="photos">With photographs</option>
+        <option value="seals">With seal impressions</option>
         <option value="profile">Archive / association profiles</option>
         <option value="secondary">Additional sources</option>
         <option value="dated">Dated historical evidence</option>
@@ -50,7 +51,7 @@ const searchUrl = (name: string, terms: string) => `https://www.google.com/searc
   <div class="catalogue-list" data-catalogue-list>
     <div class="catalogue-columns" aria-hidden="true"><span>Potter</span><span>Roster</span><span>Evidence</span><span>Works</span><span></span></div>
     {potters.map((potter) => (
-      <details class="potter" id={potter.id} data-profile={String(potter.profile)} data-secondary={String(potter.secondary)} data-dated={String(potter.dated)} data-photo={String(potter.photos.length > 0)} data-roster={potter.roster}>
+      <details class="potter" id={potter.id} data-profile={String(potter.profile)} data-secondary={String(potter.secondary)} data-dated={String(potter.dated)} data-photo={String(potter.photos.length > 0)} data-seal={String(potter.seals.length > 0)} data-roster={potter.roster}>
         <summary>
           <span class="potter-name"><b lang="zh-Hant">{potter.name}</b><small>{potter.simplified !== potter.name && <span lang="zh-Hans">{potter.simplified} · </span>}{potter.pinyin}</small></span>
           <span class="potter-roster">{potter.roster || '—'}</span>
@@ -69,6 +70,22 @@ const searchUrl = (name: string, terms: string) => `https://www.google.com/searc
               <Fragment set:html={potter.bioHtml} />
             </section>
           </div>
+          {potter.seals.length > 0 && (
+            <details class="potter-seals">
+              <summary>Seal impressions ({potter.seals.length})</summary>
+              <p class="work-note">From the <a href="https://signet.teapotway.com/" target="_blank" rel="noopener noreferrer">茶說壺途 seal archive</a>, matched to this entry by name. Shown for comparison only; a matching seal does not authenticate a pot.</p>
+              <div class="potter-gallery">
+                {potter.seals.map((seal) => (
+                  <figure>
+                    <a class="photo-link" href={seal.src} target="_blank" aria-label={`Open seal impression: ${seal.caption}`}>
+                      <img src={seal.src} width={seal.width} height={seal.height} alt={`Seal impression: ${seal.caption}`} loading="lazy" decoding="async" />
+                    </a>
+                    <figcaption>{seal.caption}<small><a href={seal.source} target="_blank" rel="noopener noreferrer">Archive page</a></small></figcaption>
+                  </figure>
+                ))}
+              </div>
+            </details>
+          )}
           <section class="potter-works">
             <h3>Work photographs and reference examples</h3>
             {potter.photos.length > 0 ? (
@@ -129,6 +146,7 @@ const searchUrl = (name: string, terms: string) => `https://www.google.com/searc
         const d = entry.dataset;
         const matchesEvidence = evidence.value === 'all'
           || (evidence.value === 'photos' && d.photo === 'true')
+          || (evidence.value === 'seals' && d.seal === 'true')
           || (evidence.value === 'profile' && d.profile === 'true')
           || (evidence.value === 'secondary' && d.secondary === 'true')
           || (evidence.value === 'dated' && d.dated === 'true')
@@ -203,15 +221,15 @@ const searchUrl = (name: string, terms: string) => `https://www.google.com/searc
   .catalogue-controls { display: grid; grid-template-columns: 2.2fr 1.2fr 1fr; gap: .8rem; margin-top: 1.3rem; align-items: end; }
   .catalogue-controls label { display: block; font-weight: 700; font-size: .78rem; color: rgb(var(--gray-dark)); }
   .catalogue-controls input, .catalogue-controls select { display: block; width: 100%; min-width: 0; height: 2.6rem; padding: .4rem .55rem; margin-top: .25rem; border: 1px solid #cdd1d6; border-radius: 6px; background: #fff; font: inherit; font-size: 1rem; font-weight: 400; color: rgb(var(--gray-dark)); }
-  .catalogue-controls input:focus-visible, .catalogue-controls select:focus-visible, .potter summary:focus-visible, .show-more:focus-visible { outline: 2px solid rgb(var(--gray)); outline-offset: 3px; }
+  .catalogue-controls input:focus-visible, .catalogue-controls select:focus-visible, .potter > summary:focus-visible, .potter-seals > summary:focus-visible, .show-more:focus-visible { outline: 2px solid rgb(var(--gray)); outline-offset: 3px; }
   .potter-catalogue .catalogue-status { color: rgb(var(--gray)); font-size: .82rem; margin: .65rem 0 .85rem; }
   .catalogue-list { border-top: 1px solid rgb(var(--gray-light)); }
-  .catalogue-columns, .potter summary { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, .8fr) minmax(0, 1.5fr) minmax(0, .7fr) 1rem; align-items: center; gap: .7rem; }
+  .catalogue-columns, .potter > summary { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, .8fr) minmax(0, 1.5fr) minmax(0, .7fr) 1rem; align-items: center; gap: .7rem; }
   .catalogue-columns { color: rgb(var(--gray)); font-size: .76rem; font-weight: 700; padding: .65rem .85rem; }
   .potter { border-bottom: 1px solid rgb(var(--gray-light)); }
-  .potter summary { list-style: none; cursor: pointer; padding: .78rem .85rem; min-height: 4.1rem; transition: background-color .12s; }
-  .potter summary::-webkit-details-marker { display:none; }
-  .potter summary:hover, .potter[open] summary { background: rgba(var(--gray-light), .55); }
+  .potter > summary { list-style: none; cursor: pointer; padding: .78rem .85rem; min-height: 4.1rem; transition: background-color .12s; }
+  .potter > summary::-webkit-details-marker { display:none; }
+  .potter > summary:hover, .potter[open] > summary { background: rgba(var(--gray-light), .55); }
   .potter-name b { display: block; font-size: 1.15rem; line-height: 1.3; color: rgb(var(--black)); }
   .potter-name small, .potter-evidence small { display: block; font-size: .78rem; line-height: 1.3; color: rgb(var(--gray)); margin-top: .2rem; }
   .potter-roster, .potter-work-count { font-size: .85rem; }
@@ -233,6 +251,9 @@ const searchUrl = (name: string, terms: string) => `https://www.google.com/searc
   .potter-content :global(p) { margin: .35rem 0 .65rem; }
   .potter-content :global(ul) { padding-left: 1.2rem; margin: .25rem 0 .65rem; }
   .potter-content :global(li) { margin-bottom: .2rem; }
+  .potter-seals { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgb(var(--gray-light)); }
+  .potter-seals > summary { cursor: pointer; font-weight: 700; font-size: 1.05rem; }
+  .potter-seals .work-note { font-size: .85rem; color: rgb(var(--gray)); margin: .45rem 0 .8rem; }
   .potter-works { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgb(var(--gray-light)); }
   .potter-works .work-note, .potter-works .work-index, .potter-works .further-research { font-size: .85rem; color: rgb(var(--gray)); margin: .45rem 0 .8rem; }
   .potter-works .work-index { color: rgb(var(--gray-dark)); }
@@ -256,7 +277,7 @@ const searchUrl = (name: string, terms: string) => `https://www.google.com/searc
     .catalogue-overview span { font-size: .72rem; }
     .catalogue-controls { grid-template-columns: 1fr 1fr; gap: .55rem; }
     .catalogue-controls .name-search { grid-column: 1/-1; }
-    .catalogue-columns, .potter summary { grid-template-columns: minmax(0,1.35fr) minmax(0,.64fr) minmax(0,1.3fr) minmax(0,.6fr) .65rem; gap: .35rem; padding-inline: .3rem; }
+    .catalogue-columns, .potter > summary { grid-template-columns: minmax(0,1.35fr) minmax(0,.64fr) minmax(0,1.3fr) minmax(0,.6fr) .65rem; gap: .35rem; padding-inline: .3rem; }
     .catalogue-columns { font-size: .68rem; }
     .potter-name b { font-size: 1rem; }
     .potter-name small, .potter-evidence small { font-size: .68rem; }
