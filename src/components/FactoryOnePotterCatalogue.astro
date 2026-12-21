@@ -1,0 +1,268 @@
+---
+import catalogue from '../data/factory-1-potters.json';
+
+const { potters, sourceKeyHtml } = catalogue;
+const stats = {
+  entries: potters.length,
+  profiles: potters.filter((p) => p.profile).length,
+  leads: potters.filter((p) => p.secondary).length,
+  dated: potters.filter((p) => p.dated).length,
+  photographs: potters.reduce((n, p) => n + p.photos.length, 0),
+  pictured: potters.filter((p) => p.photos.length).length,
+};
+const searchUrl = (name: string, terms: string) => `https://www.google.com/search?q=${encodeURIComponent(`"${name}" ${terms}`)}`;
+---
+
+<section class="potter-catalogue" aria-label="Factory 1 potter register" data-potter-catalogue>
+  <div class="catalogue-overview">
+    <div><strong>{stats.entries}</strong><span>Recorded names</span></div>
+    <div><strong>{stats.dated}</strong><span>Dated records</span></div>
+    <div><strong>{stats.profiles}</strong><span>Archive profiles</span></div>
+    <div><strong>{stats.leads}</strong><span>Further leads</span></div>
+    <div><strong>{stats.photographs}</strong><span>Photographs · {stats.pictured} names</span></div>
+  </div>
+  <div class="catalogue-controls">
+    <label class="name-search">Search the register
+      <input type="search" data-search placeholder="Chinese name, pinyin, dates, teachers, works…" autocomplete="off" />
+    </label>
+    <label>Evidence
+      <select data-evidence>
+        <option value="all">All entries</option>
+        <option value="photos">With photographs</option>
+        <option value="profile">Archive / association profiles</option>
+        <option value="secondary">Additional sources</option>
+        <option value="dated">Dated historical evidence</option>
+        <option value="rosteronly">Roster only</option>
+      </select>
+    </label>
+    <label>Roster edition
+      <select data-edition>
+        <option value="all">All years</option>
+        <option value="1986">1986</option>
+        <option value="1989">1989</option>
+        <option value="1991">1991</option>
+        <option value="extra">Supplementary names</option>
+      </select>
+    </label>
+  </div>
+  <p class="catalogue-status" data-status role="status" aria-live="polite">{stats.entries} entries. Expand a name to view its record.</p>
+  <noscript><p class="catalogue-status">Search and filtering require JavaScript. All entries remain accessible; open each photograph from its link.</p></noscript>
+  <div class="catalogue-list" data-catalogue-list>
+    <div class="catalogue-columns" aria-hidden="true"><span>Potter</span><span>Roster</span><span>Evidence</span><span>Works</span><span></span></div>
+    {potters.map((potter) => (
+      <details class="potter" id={potter.id} data-profile={String(potter.profile)} data-secondary={String(potter.secondary)} data-dated={String(potter.dated)} data-photo={String(potter.photos.length > 0)} data-roster={potter.roster}>
+        <summary>
+          <span class="potter-name"><b lang="zh-Hant">{potter.name}</b><small>{potter.simplified !== potter.name && <span lang="zh-Hans">{potter.simplified} · </span>}{potter.pinyin}</small></span>
+          <span class="potter-roster">{potter.roster || '—'}</span>
+          <span class="potter-evidence">{potter.evidence}{potter.birth && <small>Born {potter.birth} (source)</small>}{potter.dated && <small>Dated history available</small>}</span>
+          <span class="potter-work-count">{potter.workCount}</span>
+          <span class="disclosure" aria-hidden="true"></span>
+        </summary>
+        <div class="potter-content">
+          <div class="potter-details">
+            <section>
+              <h3>Factory history</h3>
+              <Fragment set:html={potter.historyHtml} />
+            </section>
+            <section>
+              <h3>Biographical findings</h3>
+              <Fragment set:html={potter.bioHtml} />
+            </section>
+          </div>
+          <section class="potter-works">
+            <h3>Work photographs and reference examples</h3>
+            {potter.photos.length > 0 ? (
+              <>
+                <p class="work-note">These works are attributed by the named source. Their dates may fall outside Factory 1 employment.</p>
+                <div class="potter-gallery">
+                  {potter.photos.map((photo) => (
+                    <figure>
+                      <a class="photo-link" href={photo.url} target="_blank" rel="noopener noreferrer" aria-label={`Open original photograph: ${photo.caption}`}>
+                        <img data-src={photo.url} alt={photo.alt} loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+                        <span class="photo-fallback" hidden>Open original photograph ↗</span>
+                        <noscript>Open original photograph ↗</noscript>
+                      </a>
+                      <figcaption>{photo.caption}<small>{photo.kind} · <a href={photo.source} target="_blank" rel="noopener noreferrer">Source page</a></small></figcaption>
+                    </figure>
+                  ))}
+                </div>
+              </>
+            ) : !potter.workIndex ? <p class="work-note">No individually attributed work photograph was verified.{potter.secondary && ' The linked sources may contain further examples.'}</p> : null}
+            {potter.workIndex && (
+              <p class="work-index"><strong>Named work references</strong><br />{potter.workIndex}</p>
+            )}
+            <p class="further-research"><a href={searchUrl(potter.simplified, '紫砂壶')} target="_blank" rel="noopener noreferrer">Search works</a> · <a href={searchUrl(potter.name, '紫砂壺 印款')} target="_blank" rel="noopener noreferrer">Search seals</a> · <a href="https://signet.teapotway.com/" target="_blank" rel="noopener noreferrer">Seal archive</a></p>
+          </section>
+        </div>
+      </details>
+    ))}
+  </div>
+  <p class="empty-state" data-empty hidden>No matching potters. Try another spelling or reset the filters.</p>
+  <button type="button" class="show-more" data-more hidden>Show 50 more entries</button>
+  <section class="historical-sources">
+    <h2>Historical source key</h2>
+    <p>Lettered references in the register refer to the sources below. Additional biographies and photographs are linked within each entry.</p>
+    <ul class="source-list" set:html={sourceKeyHtml} />
+  </section>
+</section>
+
+<script>
+  const normalise = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const pageSize = 50;
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-potter-catalogue]')) {
+    const search = root.querySelector<HTMLInputElement>('[data-search]')!;
+    const evidence = root.querySelector<HTMLSelectElement>('[data-evidence]')!;
+    const edition = root.querySelector<HTMLSelectElement>('[data-edition]')!;
+    const status = root.querySelector<HTMLElement>('[data-status]')!;
+    const empty = root.querySelector<HTMLElement>('[data-empty]')!;
+    const more = root.querySelector<HTMLButtonElement>('[data-more]')!;
+    const entries = Array.from(root.querySelectorAll<HTMLDetailsElement>('.potter'));
+    const index = entries.map((entry) => normalise(entry.textContent ?? ''));
+    let limit = pageSize;
+
+    function update() {
+      const terms = normalise(search.value.trim()).split(/\s+/).filter(Boolean);
+      let matched = 0;
+      let shown = 0;
+      entries.forEach((entry, i) => {
+        const d = entry.dataset;
+        const matchesEvidence = evidence.value === 'all'
+          || (evidence.value === 'photos' && d.photo === 'true')
+          || (evidence.value === 'profile' && d.profile === 'true')
+          || (evidence.value === 'secondary' && d.secondary === 'true')
+          || (evidence.value === 'dated' && d.dated === 'true')
+          || (evidence.value === 'rosteronly' && d.profile === 'false' && d.secondary === 'false' && d.dated === 'false');
+        const matchesEdition = edition.value === 'all'
+          || (edition.value === 'extra' && !d.roster)
+          || (d.roster ?? '').split(/\s+/).includes(edition.value);
+        const matches = matchesEvidence && matchesEdition && terms.every((term) => index[i].includes(term));
+        if (matches) matched++;
+        const visible = matches && shown < limit;
+        entry.hidden = !visible;
+        if (visible) shown++;
+      });
+      status.textContent = `Showing ${shown} of ${matched} ${matched === 1 ? 'entry' : 'entries'}. Expand a name to view its record.`;
+      more.hidden = shown >= matched;
+      more.textContent = `Show ${Math.min(pageSize, matched - shown)} more entries`;
+      empty.hidden = matched !== 0;
+    }
+
+    function reset() { limit = pageSize; update(); }
+    function loadPhotos(entry: HTMLDetailsElement) {
+      for (const photo of entry.querySelectorAll<HTMLImageElement>('img[data-src]')) {
+        if (photo.hasAttribute('src')) continue;
+        photo.addEventListener('error', () => {
+          photo.hidden = true;
+          photo.parentElement?.querySelector<HTMLElement>('.photo-fallback')?.removeAttribute('hidden');
+        }, { once: true });
+        photo.src = photo.dataset.src!;
+      }
+    }
+    function revealHash() {
+      const id = location.hash.slice(1);
+      const entry = entries.find((item) => item.id === id);
+      if (!entry) return;
+      search.value = ''; evidence.value = 'all'; edition.value = 'all';
+      limit = Math.max(pageSize, entries.indexOf(entry) + 1);
+      update(); entry.open = true; loadPhotos(entry);
+      requestAnimationFrame(() => entry.scrollIntoView({ block: 'center' }));
+    }
+    search.addEventListener('input', reset);
+    evidence.addEventListener('change', reset);
+    edition.addEventListener('change', reset);
+    more.addEventListener('click', () => { limit += pageSize; update(); });
+    entries.forEach((entry) => entry.addEventListener('toggle', () => { if (entry.open) loadPhotos(entry); }));
+    update();
+    revealHash();
+    window.addEventListener('hashchange', revealHash);
+  }
+</script>
+
+<style>
+  .potter-catalogue {
+    width: min(1020px, calc(100vw - 2em));
+    margin: 2rem 0 2rem 50%;
+    transform: translateX(-50%);
+    font-size: .85em;
+    line-height: 1.5;
+  }
+  .potter-catalogue, .potter-catalogue * { box-sizing: border-box; }
+  .potter-catalogue [hidden] { display: none !important; }
+  .catalogue-overview {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: .75rem;
+    padding: .8rem 0 1.2rem;
+    border-top: 1px solid rgb(var(--gray-light));
+    border-bottom: 1px solid rgb(var(--gray-light));
+    text-align: center;
+  }
+  .catalogue-overview strong { display: block; font-size: 1.65rem; color: rgb(var(--black)); line-height: 1.2; }
+  .catalogue-overview span { font-size: .8rem; color: rgb(var(--gray)); }
+  .catalogue-controls { display: grid; grid-template-columns: 2.2fr 1.2fr 1fr; gap: .8rem; margin-top: 1.3rem; align-items: end; }
+  .catalogue-controls label { display: block; font-weight: 700; font-size: .78rem; color: rgb(var(--gray-dark)); }
+  .catalogue-controls input, .catalogue-controls select { display: block; width: 100%; min-width: 0; height: 2.6rem; padding: .4rem .55rem; margin-top: .25rem; border: 1px solid #cdd1d6; border-radius: 6px; background: #fff; font: inherit; font-size: 1rem; font-weight: 400; color: rgb(var(--gray-dark)); }
+  .catalogue-controls input:focus-visible, .catalogue-controls select:focus-visible, .potter summary:focus-visible, .show-more:focus-visible { outline: 2px solid rgb(var(--gray)); outline-offset: 3px; }
+  .potter-catalogue .catalogue-status { color: rgb(var(--gray)); font-size: .82rem; margin: .65rem 0 .85rem; }
+  .catalogue-list { border-top: 1px solid rgb(var(--gray-light)); }
+  .catalogue-columns, .potter summary { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, .8fr) minmax(0, 1.5fr) minmax(0, .7fr) 1rem; align-items: center; gap: .7rem; }
+  .catalogue-columns { color: rgb(var(--gray)); font-size: .76rem; font-weight: 700; padding: .65rem .85rem; }
+  .potter { border-bottom: 1px solid rgb(var(--gray-light)); }
+  .potter summary { list-style: none; cursor: pointer; padding: .78rem .85rem; min-height: 4.1rem; transition: background-color .12s; }
+  .potter summary::-webkit-details-marker { display:none; }
+  .potter summary:hover, .potter[open] summary { background: rgba(var(--gray-light), .55); }
+  .potter-name b { display: block; font-size: 1.15rem; line-height: 1.3; color: rgb(var(--black)); }
+  .potter-name small, .potter-evidence small { display: block; font-size: .78rem; line-height: 1.3; color: rgb(var(--gray)); margin-top: .2rem; }
+  .potter-roster, .potter-work-count { font-size: .85rem; }
+  .potter-evidence { font-size: .88rem; font-weight: 700; line-height: 1.35; }
+  .potter-evidence small { font-weight: normal; }
+  .disclosure { width: .48rem; height: .48rem; border-bottom: 1.6px solid currentColor; border-right: 1.6px solid currentColor; transform: rotate(45deg); margin: 0 0 .2rem .15rem; }
+  .potter[open] .disclosure { transform: rotate(225deg); margin-bottom: -.2rem; }
+  .potter-content { padding: .95rem .85rem 1.2rem; background: #fff; }
+  .potter-details { display: grid; grid-template-columns: 1fr 1.6fr; gap: 1.3rem; }
+  .potter-details > section { min-width: 0; }
+  .potter-content h3 { font-size: 1.15rem; margin: 0 0 .7rem; }
+  .potter-content :global(h4) { font-size: .94rem; margin: 0 0 .35rem; }
+  .potter-content :global(.fact) { margin: .65rem 0; font-size: .9rem; }
+  .potter-content :global(.fact-label) { display: block; font-size: .75rem; font-weight: 700; color: rgb(var(--gray)); margin-bottom: .12rem; }
+  .potter-content :global(.source-block) { border-top: 1px solid rgb(var(--gray-light)); padding: .65rem 0 0; margin-top: .8rem; overflow-wrap: anywhere; }
+  .potter-content :global(.source-block:first-of-type) { border: 0; padding: 0; margin-top: 0; }
+  .potter-content :global(.source-link), .potter-content :global(.links) { font-size: .85rem; }
+  .potter-content :global(.muted), .potter-content :global(.unknown) { font-size: .85rem; color: rgb(var(--gray)); }
+  .potter-content :global(p) { margin: .35rem 0 .65rem; }
+  .potter-content :global(ul) { padding-left: 1.2rem; margin: .25rem 0 .65rem; }
+  .potter-content :global(li) { margin-bottom: .2rem; }
+  .potter-works { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgb(var(--gray-light)); }
+  .potter-works .work-note, .potter-works .work-index, .potter-works .further-research { font-size: .85rem; color: rgb(var(--gray)); margin: .45rem 0 .8rem; }
+  .potter-works .work-index { color: rgb(var(--gray-dark)); }
+  .potter-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 100%), 1fr)); gap: .9rem; margin: .9rem 0 1.1rem; }
+  .potter-gallery figure { margin: 0; min-width: 0; }
+  .photo-link { display: flex; align-items: center; justify-content: center; aspect-ratio: 1; background: #f9f9f9; border-radius: 6px; overflow: hidden; }
+  .photo-link img { display: block; height: 100%; width: 100%; object-fit: contain; border-radius: 0; }
+  .photo-fallback { font-size: .8rem; text-align:center; padding: .5rem; }
+  .potter-gallery figcaption { margin-top: .35rem; font-size: .79rem; line-height: 1.4; }
+  .potter-gallery figcaption small { display: block; font-size: .75rem; color: rgb(var(--gray)); margin-top: .25rem; }
+  .show-more { display: block; margin: 1rem auto 0; border: 1px solid #cdd1d6; border-radius: 6px; background: #fff; font: inherit; cursor: pointer; color: rgb(var(--gray-dark)); padding: .55rem 1rem; }
+  .show-more:hover { background: rgba(var(--gray-light), .55); }
+  .potter-catalogue .empty-state { text-align: center; margin: 1.2rem 0; }
+  .historical-sources { margin: 2.2rem auto 0; max-width: 720px; }
+  .historical-sources h2 { font-size: 1.4rem; }
+  .historical-sources p, .historical-sources .source-list { font-size: .87rem; line-height: 1.6; margin-bottom: .75rem; }
+  .source-list { padding: 0; list-style: none; overflow-wrap: anywhere; }
+  @media (max-width: 650px) {
+    .catalogue-overview { grid-template-columns: repeat(3,minmax(0,1fr)); row-gap: 1rem; }
+    .catalogue-overview strong { font-size: 1.35rem; }
+    .catalogue-overview span { font-size: .72rem; }
+    .catalogue-controls { grid-template-columns: 1fr 1fr; gap: .55rem; }
+    .catalogue-controls .name-search { grid-column: 1/-1; }
+    .catalogue-columns, .potter summary { grid-template-columns: minmax(0,1.35fr) minmax(0,.64fr) minmax(0,1.3fr) minmax(0,.6fr) .65rem; gap: .35rem; padding-inline: .3rem; }
+    .catalogue-columns { font-size: .68rem; }
+    .potter-name b { font-size: 1rem; }
+    .potter-name small, .potter-evidence small { font-size: .68rem; }
+    .potter-roster, .potter-work-count, .potter-evidence { font-size: .73rem; }
+    .potter-details { grid-template-columns: 1fr; gap: 1rem; }
+    .potter-content { padding: .8rem .55rem; }
+    .potter-gallery { grid-template-columns: repeat(2, minmax(0,1fr)); gap: .65rem; }
+  }
+</style>
