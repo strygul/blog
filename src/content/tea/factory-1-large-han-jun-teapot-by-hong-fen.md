@@ -1,5 +1,5 @@
 ---
-title: "Factory 1 Large Han Jun Teapot by Hong Fen"
+title: "Factory 1 Large Han Jun Teapot by Zhang Hongfen"
 pubDate: "2020-08-27"
 category:
   - "Tea"
@@ -42,7 +42,7 @@ It is not the only dated Large Han Jun I have seen. It is just that I have final
 
 **Engraving:** “In the spring wind, ten thousand willow branches sway” (春風楊柳萬千條), signed Shisheng (石生)
 
-**Source:** “Farewell to the God of Plague” (送瘟神), regulated verse, second of two poems, February 1956, by Mao Zedong (毛澤東)
+**Source:** “Farewell to the God of Plague” (送瘟神), regulated verse, second of two poems, February 1956, by Mao Zedong (毛澤東) [Translator’s note: the original article gives this date, but the poem is dated 1 July 1958.]
 
 > In the spring wind, ten thousand willow branches sway;
 > six hundred million in this sacred land, every one a sage like Yao or Shun.
@@ -54,19 +54,19 @@ It is not the only dated Large Han Jun I have seen. It is just that I have final
 > Paper boats and bright candles light up the sky as they burn.
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-large-han-jun-teapot-by-hong-fen/02.webp" alt="Factory 1 Large Han Jun Teapot by Hong Fen, view 2" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-large-han-jun-teapot-by-hong-fen/02.webp" alt="Factory 1 Large Han Jun Teapot by Zhang Hongfen, view 2" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-large-han-jun-teapot-by-hong-fen/03.webp" alt="Factory 1 Large Han Jun Teapot by Hong Fen, view 3" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-large-han-jun-teapot-by-hong-fen/03.webp" alt="Factory 1 Large Han Jun Teapot by Zhang Hongfen, view 3" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-large-han-jun-teapot-by-hong-fen/04.webp" alt="Factory 1 Large Han Jun Teapot by Hong Fen, view 4" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-large-han-jun-teapot-by-hong-fen/04.webp" alt="Factory 1 Large Han Jun Teapot by Zhang Hongfen, view 4" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-large-han-jun-teapot-by-hong-fen/05.webp" alt="Factory 1 Large Han Jun Teapot by Hong Fen, view 5" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-large-han-jun-teapot-by-hong-fen/05.webp" alt="Factory 1 Large Han Jun Teapot by Zhang Hongfen, view 5" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 **Engraving:** “The fragrance of plum blossom comes from bitter cold” (梅花香從苦寒來)
@@ -93,7 +93,7 @@ The base seal is the square four-character 中國宜興 (Zhong Guo Yixing), of t
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-large-han-jun-teapot-by-hong-fen/09.webp" alt="Factory 1 Large Han Jun Teapot by Hong Fen, view 9" width="400" height="300" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-large-han-jun-teapot-by-hong-fen/09.webp" alt="Factory 1 Large Han Jun Teapot by Zhang Hongfen, view 9" width="400" height="300" loading="lazy" decoding="async" />
 </figure>
 
 A net filter with a double row of holes inside the pot.
@@ -109,11 +109,11 @@ The feel of the lid’s interior, and the seal 洪芬 (Hongfen).
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-large-han-jun-teapot-by-hong-fen/12.webp" alt="Factory 1 Large Han Jun Teapot by Hong Fen, view 12" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-large-han-jun-teapot-by-hong-fen/12.webp" alt="Factory 1 Large Han Jun Teapot by Zhang Hongfen, view 12" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-large-han-jun-teapot-by-hong-fen/13.webp" alt="Factory 1 Large Han Jun Teapot by Hong Fen, view 13" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-large-han-jun-teapot-by-hong-fen/13.webp" alt="Factory 1 Large Han Jun Teapot by Zhang Hongfen, view 13" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 Two close-ups to finish.
