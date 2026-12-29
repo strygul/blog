@@ -5,7 +5,7 @@ category:
   - "Tea"
   - "Teapots"
   - "Yixing"
-description: "A 90 ml Curved-Spout Yangxian from about 1982, one of Factory 1’s small ’82 pots, with a close look at niangao clay, its iron content and its origins."
+description: "A 90 ml Curved-Spout Yangxian from about 1982, one of Factory 1’s 1982 miniatures, with a close look at niangao clay, its iron content and its origins."
 heroImage: "../../../public/tea/posts/factory-1-curved-spout-teapot-with-a-yangxian-zisha-seal/01.webp"
 ---
 
@@ -27,11 +27,11 @@ This is an English translation of <a href="https://www.teapotway.com/%e7%b4%ab%e
 <b>Handle seal:</b> None
 </p>
 
-The Curved-Spout Yangxian is one of the small teapots of the “82 small pieces” (82小品) category. It is little in capacity, small but exquisite, and one of the collectables many fellow collectors go after. The “82 small pieces” are the small teapots that Yixing Zisha Factory 1 produced around 1982, all of them around 100 ml. The pots may be small, but the workmanship is refined. Small pots are even harder to make than medium ones, so most were made by veteran craftspeople, and you can tell from the pot itself that the skill behind it is out of the ordinary.
+The Curved-Spout Yangxian is one of the small teapots of the “1982 miniatures” (82小品) category. It is little in capacity, small but exquisite, and one of the collectables many fellow collectors go after. The “1982 miniatures” are the small teapots that Yixing Zisha Factory 1 produced around 1982, all of them around 100 ml. The pots may be small, but the workmanship is refined. Small pots are even harder to make than medium ones, so most were made by veteran craftspeople, and you can tell from the pot itself that the skill behind it is out of the ordinary.
 
 Small teapots have always been popular with tea lovers in Taiwan and Fujian. They work well for rock tea, Tieguanyin, oolong and so on, suit drinking alone or as a pair, and are also quite economical when it comes to the more precious teas.
 
-Niangao clay (“rice-cake clay”) is commonly seen in the early 1980s. It existed only briefly at Factory 1, from roughly the late 1970s to around 1985. Its fired colour lies between qingshuini and hongni. The clay has a heavy character and isn’t suited to large pots, so it is mostly found in small ones. Its texture is fine and dense, with a sense of weight. With seasoning its colour turns gentle and lustrous, and to the touch it is like balm or cream. People love it for this look, so like niangao rice cake. Depending on whether it was fired hotter or cooler, the clay leans towards purple or towards red.
+Niangao clay (“rice-cake clay”) is commonly seen in the early 1980s. It existed only briefly at Factory 1, from roughly the late 1970s to around 1985. Its fired colour lies between qingshuini and hongni. The clay has a strong character and isn’t suited to large pots, so it is mostly found in small ones. Its texture is fine and dense, with a sense of weight. With seasoning its colour turns gentle and lustrous, and to the touch it is like balm or cream. People love it for this look, so like niangao rice cake. Depending on whether it was fired hotter or cooler, the clay leans towards purple or towards red.
 
 <figure class="full-size">
   <img src="/tea/posts/factory-1-curved-spout-teapot-with-a-yangxian-zisha-seal/02.webp" alt="Factory 1 Curved-Spout Teapot with a Yangxian Zisha Seal, view 2" width="1200" height="900" loading="lazy" decoding="async" />
