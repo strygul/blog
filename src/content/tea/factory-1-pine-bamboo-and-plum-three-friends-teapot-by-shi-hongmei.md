@@ -28,7 +28,7 @@ This is an English translation of <a href="https://www.teapotway.com/%e7%b4%ab%e
 
 ## A Closer Look
 
-The Pine, Bamboo and Plum Three Friends teapot is a traditional piece of zisha huahuo (花貨, naturalistic ware) from the zisha craft factory. The shape brings together the “three friends of winter” (歲寒三友) in one pot. The body is made up of three parts: pine bark, bamboo joints and a plum trunk. The pine bark is a layer of dark zini applied to the surface, the bamboo joints and leaf decoration are coated in lüni slip, and the plum trunk is the qingshuini of the pot itself. The spout is a bamboo joint coated in lüni slip, the handle is a plum trunk, and the knob is a pine branch with needles.
+The Pine, Bamboo and Plum Three Friends teapot is a traditional piece of zisha huahuo (花貨, naturalistic ware) from the zisha craft factory. The shape brings together the “three friends of winter” (歲寒三友) in one pot. The body is made up of three parts: pine bark, bamboo joints and a plum stump. The pine bark is a layer of dark zini applied to the surface, the bamboo joints and leaf decoration are coated in lüni slip, and the plum stump is the qingshuini of the pot itself. The spout is a bamboo joint coated in lüni slip, the handle is a plum stump, and the knob is a pine branch with needles.
 
 The Three Friends comes in two sizes: the small holds about 180 ml, the large about 480 ml. The shape stayed in production right up to the 1990s. Look at the lüni, the shape, the workmanship and the seals of each period to tell them apart. Generally speaking, the large ones are somewhat finer than the small ones.
 
