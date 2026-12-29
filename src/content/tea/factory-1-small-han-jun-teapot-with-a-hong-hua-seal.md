@@ -49,7 +49,7 @@ Engraving: 客散茶甘留舌本 石如 刻 (“The guests have gone, yet the sw
 Engraving:
 
 - Bronze script: 飲其永用享 (“Drink from it; may it be used and enjoyed for ever”)
-- Running-cursive script: 石如生作於蜀山斜 (“Made by Shi Rusheng on the slope of Shushan”)
+- Running-cursive script: 石如生作於蜀山斜 (“Made by Shi Rusheng on the slope of Shushan”) [Translator’s note: probably the same engraver as Shi Ru above.]
 
 <figure class="full-size">
   <img src="/tea/posts/factory-1-small-han-jun-teapot-with-a-hong-hua-seal/05.webp" alt="Engraving in bronze script and running-cursive script" width="1200" height="900" loading="lazy" decoding="async" />
