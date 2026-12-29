@@ -32,7 +32,7 @@ Shuiping with a low cup count may not be practical, but they don’t come cheap 
 
 A little 3-cup Shuiping is about the same size as a 4-cup one, with only around 10 ml between them. At the same cup count, a zini pot is slightly larger than a hongni one because of their different shrinkage. It is also a good capacity for drinking alone. Small as the 3-cup Shuiping is, its making and form are still taken seriously. The lines, the workmanship, the clean cut-off of the pour: none of what should be there can be skimped on.
 
-The hongni used by the Zisha Craft Factory from the 1960s to the 1970s is commonly called xiao hongni. It came mainly from Chuanbu (川埠) and Zhaozhuang (趙莊山), and is a hard, orange-red clay of really excellent quality. It ran short in the late 1970s, and only in the 1980s was Huanglongshan (黃龍山) hongni developed. The hongni from the pre-factory years to the 1960s was probably shihuang ni (石黃泥), a tender clay that wrinkles and blisters easily and is dark red in colour.
+The hongni used by the Zisha Craft Factory from the 1960s to the 1970s is commonly called xiao hongni. It came mainly from Chuanbu (川埠) and Zhaozhuangshan (趙莊山), and is a hard, orange-red clay of really excellent quality. It ran short in the late 1970s, and only in the 1980s was Huanglongshan (黃龍山) hongni developed. The hongni from the pre-factory years to the 1960s was probably shihuang ni (石黃泥), a tender clay that wrinkles and blisters easily and is dark red in colour.
 
 <figure class="full-size">
   <img src="/tea/posts/factory-1-three-cup-red-shuiping-with-a-zhong-guo-yixing-seal/02.webp" alt="Factory 1 Three-Cup Red Shuiping with a Zhong Guo Yixing Seal, view 2" width="1200" height="903" loading="lazy" decoding="async" />
