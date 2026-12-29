@@ -60,10 +60,10 @@ The workmanship and feel inside the pot.
   <figcaption>1960s Persimmon teapot: workmanship on the inside of the base</figcaption>
 </figure>
 
-The base is a “single-press” base (一捺底, yi na di), with no seal.
+The base is a pressed base (一捺底, yi na di), with no seal.
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-persimmon-teapot-from-the-1960s/07.webp" alt="Unsealed single-press base" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-persimmon-teapot-from-the-1960s/07.webp" alt="Unsealed pressed base" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="full-size">
