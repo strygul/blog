@@ -1,5 +1,5 @@
 ---
-title: "Factory 1 Zhou Pan Teapot with a 1980 Gengshen Year Seal"
+title: "Factory 1 Zhou Pan Teapot with an Engraved 1980 Gengshen Date"
 pubDate: "2021-12-24"
 category:
   - "Tea"
@@ -37,15 +37,15 @@ I first saw the Zhou Pan with the seal at the end of 2020. It has the air of an 
 What luck! At the end of 2021 a good friend happened to acquire one of the date-engraved pots. The moment I saw it I was beside myself with joy, and begged my friend to part with it (robbed them). And so the birth pot was (seized) mine! Of course, I also had to send several dozen “little friends” to carry it home. [Translator’s note: Taiwanese slang for banknotes, after the children on the NT$1,000 note.] According to my friend, the pot had been in their house for less than an hour before I hauled it away.
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-zhou-pan-teapot-with-a-1980-gengshen-year-seal/02.webp" alt="Factory 1 Zhou Pan Teapot with a 1980 Gengshen Year Seal, view 2" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-zhou-pan-teapot-with-a-1980-gengshen-year-seal/02.webp" alt="Factory 1 Zhou Pan Teapot with an Engraved 1980 Gengshen Date, view 2" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-zhou-pan-teapot-with-a-1980-gengshen-year-seal/03.webp" alt="Factory 1 Zhou Pan Teapot with a 1980 Gengshen Year Seal, view 3" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-zhou-pan-teapot-with-a-1980-gengshen-year-seal/03.webp" alt="Factory 1 Zhou Pan Teapot with an Engraved 1980 Gengshen Date, view 3" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-zhou-pan-teapot-with-a-1980-gengshen-year-seal/04.webp" alt="Factory 1 Zhou Pan Teapot with a 1980 Gengshen Year Seal, view 4" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-zhou-pan-teapot-with-a-1980-gengshen-year-seal/04.webp" alt="Factory 1 Zhou Pan Teapot with an Engraved 1980 Gengshen Date, view 4" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 In the two pictures below you can see that the lines of the handle and spout are very good, with real spirit in the play of line and curve.
@@ -100,7 +100,7 @@ Engraved on the base is the date: 時在庚申年冬月 (“in the winter month 
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-zhou-pan-teapot-with-a-1980-gengshen-year-seal/13.webp" alt="Factory 1 Zhou Pan Teapot with a 1980 Gengshen Year Seal, view 13" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-zhou-pan-teapot-with-a-1980-gengshen-year-seal/13.webp" alt="Factory 1 Zhou Pan Teapot with an Engraved 1980 Gengshen Date, view 13" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 And to finish, as usual, two beauty shots from different angles.
