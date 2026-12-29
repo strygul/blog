@@ -1,11 +1,11 @@
 ---
-title: "Factory 1 Small Honey Peach Teapot by Nian Fang"
+title: "Factory 1 Small Honey Peach Teapot by Yang Nianfang"
 pubDate: "2020-12-31"
 category:
   - "Tea"
   - "Teapots"
   - "Yixing"
-description: "Yang Nianfang’s Small Honey Peach in duanni, one of Factory 1’s “82 miniatures”: about 80 ml, single hole, with a 孟臣 (Mengchen) base seal."
+description: "Yang Nianfang’s Small Honey Peach in duanni, one of Factory 1’s “1982 miniatures”: about 80 ml, single hole, with a 孟臣 (Mengchen) base seal."
 heroImage: "../../../public/tea/posts/factory-1-small-honey-peach-teapot-by-nian-fang/01.webp"
 ---
 
@@ -28,22 +28,22 @@ This is an English translation of <a href="https://www.teapotway.com/%e7%b4%ab%e
 
 ## A Closer Look
 
-The Small Honey Peach is one of the series of miniature zisha teapots that Factory 1 made in the early 1980s. They hold around 100 ml and are popularly known as the “82 miniatures” (82小品). About ten of the shapes carry the two-character seal 孟臣 (Mengchen). The 82 miniatures are small and exquisite, suited to the gongfu tea habits of Fujian, Hong Kong and Taiwan, and many fellow collectors are after them. The teapots may not hold much, but the workmanship is exquisite. Miniature teapots are harder to make than medium-sized ones, so most were made by veteran craftspeople, and you can see from the teapots themselves that their skill was out of the ordinary.
+The Small Honey Peach is one of the series of miniature zisha teapots that Factory 1 made in the early 1980s. They hold around 100 ml and are popularly known as the “1982 miniatures” (82小品). About ten of the shapes carry the two-character seal 孟臣 (Mengchen). The 1982 miniatures are small and exquisite, suited to the gongfu tea habits of Fujian, Hong Kong and Taiwan, and many fellow collectors are after them. The teapots may not hold much, but the workmanship is exquisite. Miniature teapots are harder to make than medium-sized ones, so most were made by veteran craftspeople, and you can see from the teapots themselves that their skill was out of the ordinary.
 
 Yang Nianfang was a workshop potter in the early days of the Zisha Craft Factory and was good at huahuo (花貨, naturalistic ware). Yang’s naturalistic teapots have outstanding spirit and charm, and the Ting Zhu (挺竹壺, “Upright Bamboo”) is the most sought after of all.
 
-Among the 82 miniatures, the Small Honey Peach comes in two shapes. The other has small leaves in lüni (綠泥, green clay) and the base seal 研砂樓 (Yan Sha Lou). I hope I’ll have the chance to get hold of one some day and make a pair.
+Among the 1982 miniatures, the Small Honey Peach comes in two shapes. The other has small leaves in lüni (綠泥, green clay) and the base seal 研砂樓 (Yan Sha Lou). I hope I’ll have the chance to get hold of one some day and make a pair.
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-small-honey-peach-teapot-by-nian-fang/02.webp" alt="Factory 1 Small Honey Peach Teapot by Nian Fang, view 2" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-small-honey-peach-teapot-by-nian-fang/02.webp" alt="Factory 1 Small Honey Peach Teapot by Yang Nianfang, view 2" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-small-honey-peach-teapot-by-nian-fang/03.webp" alt="Factory 1 Small Honey Peach Teapot by Nian Fang, view 3" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-small-honey-peach-teapot-by-nian-fang/03.webp" alt="Factory 1 Small Honey Peach Teapot by Yang Nianfang, view 3" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-small-honey-peach-teapot-by-nian-fang/04.webp" alt="Factory 1 Small Honey Peach Teapot by Nian Fang, view 4" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-small-honey-peach-teapot-by-nian-fang/04.webp" alt="Factory 1 Small Honey Peach Teapot by Yang Nianfang, view 4" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 The feel of the lid’s interior, and the seal 年芳 (Nianfang).
