@@ -54,13 +54,13 @@ The key point here:
 
 It was Xu who, leading a team at the Zisha Craft Factory in those days, made plaster moulds a dedicated and unified practice, with iron moulds for making lids added later. This was around 1958 to 1960.
 
-The Ceramics Industry volume of the Jiangsu Provincial Gazetteer has another record: “From 1964, exports of zisha teapots increased somewhat… At the same time, export sales of Shuiping teapots of all kinds also kept increasing. At this time, in order to complete the Shuiping export task on schedule, the Yixing Zisha Craft Factory developed an eccentric wheel (偏心轆轤車) for making the teapot body, which raised efficiency tenfold. Lids were pressed in iron moulds and then handed to the workers to finish. But because the work quotas were rather high, the workers found them hard to accept, and it was used for only a few years.”
+The Ceramics Industry volume of the Jiangsu Provincial Gazetteer has another record: “From 1964, exports of zisha teapots increased somewhat… At the same time, export sales of Shuiping teapots of all kinds also kept increasing. At this time, in order to complete the Shuiping export task on schedule, the Yixing Zisha Craft Factory developed an eccentric jigger wheel (偏心轆轤車) for making the teapot body, which raised efficiency tenfold. Lids were pressed in iron moulds and then handed to the workers to finish. But because the work quotas were rather high, the workers found them hard to accept, and it was used for only a few years.”
 
 ### What We Can Roughly Conclude
 
 1. The use of moulds for standard Shuiping teapots began at the latest before the mid-1940s. Perhaps even earlier, in the period of private operation in the 1930s, a small number of potters were already using them, but fully handmade work still accounted for the largest share.
 2. Making lids with iron plate moulds came later, starting between 1958 and 1960.
-3. In 1964, an eccentric wheel began to be used to make the teapot body. (It made it easier to rotate the body while working.)
+3. In 1964, an eccentric jigger wheel began to be used to make the teapot body. (It made it easier to rotate the body while working.)
 4. Iron plate moulds and plaster moulds for making lids existed at the same time, and the iron plate moulds ended around the early 1980s.
 
 ### A Pre-Factory Mould-Made Pot
