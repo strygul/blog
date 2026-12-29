@@ -1,5 +1,5 @@
 ---
-title: "Factory 1 Dong Po Hat Teapot with a Shape-Name Seal"
+title: "Factory 1 Dong Po Hat Teapot with an Engraved Shape Name"
 pubDate: "2019-05-02"
 category:
   - "Tea"
@@ -30,7 +30,7 @@ Among the teapots produced by Zisha Factory 1, besides the commonly seen name se
 
 From what I know, the institute’s products were mostly for development, sampling or experiment. They are therefore more refined than other products of the same period, but not many were made, and most are the work of senior potters.
 
-This Dong Po Hat caught my eye at first sight, but it isn’t a shape often seen from Zisha Factory 1. Apart from the “82 small pieces” of the early 1980s, with a sand-sprinkled surface and the Jiang Ji (江記) mark, I do recall once seeing a late 1980s one with an engraved mark, which was also larger in capacity than the early 1980s version. So after some pondering I bought it. When it arrived I studied it carefully, and I think I can be sure it is a Factory 1 product (says who? Says me, ha!). I’m really pleased!
+This Dong Po Hat caught my eye at first sight, but it isn’t a shape often seen from Zisha Factory 1. Apart from the “1982 miniatures” of the early 1980s, with a sand-sprinkled surface and the Jiang Ji (江記) mark, I do recall once seeing a late 1980s one with an engraved mark, which was also larger in capacity than the early 1980s version. So after some pondering I bought it. When it arrived I studied it carefully, and I think I can be sure it is a Factory 1 product (says who? Says me, ha!). I’m really pleased!
 
 The engraving on the body:
 
@@ -40,15 +40,15 @@ The engraving on the body:
 > (一榻茶煙結翠，半窗花雨留香。)
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-dong-po-hat-teapot-with-a-shape-name-seal/02.webp" alt="Factory 1 Dong Po Hat Teapot with a Shape-Name Seal, view 2" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-dong-po-hat-teapot-with-a-shape-name-seal/02.webp" alt="Factory 1 Dong Po Hat Teapot with an Engraved Shape Name, view 2" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-dong-po-hat-teapot-with-a-shape-name-seal/03.webp" alt="Factory 1 Dong Po Hat Teapot with a Shape-Name Seal, view 3" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-dong-po-hat-teapot-with-a-shape-name-seal/03.webp" alt="Factory 1 Dong Po Hat Teapot with an Engraved Shape Name, view 3" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-dong-po-hat-teapot-with-a-shape-name-seal/04.webp" alt="Factory 1 Dong Po Hat Teapot with a Shape-Name Seal, view 4" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-dong-po-hat-teapot-with-a-shape-name-seal/04.webp" alt="Factory 1 Dong Po Hat Teapot with an Engraved Shape Name, view 4" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 The feel of the lid’s interior.
