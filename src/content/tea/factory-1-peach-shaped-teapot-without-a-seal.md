@@ -63,7 +63,7 @@ One look at the inside and you know this was mould-formed! But judging from the 
   <img src="/tea/posts/factory-1-peach-shaped-teapot-without-a-seal/07.webp" alt="Working marks inside the mould-formed pot" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
-The base is a pressed-in base (捺底, na di).
+The base is a pressed base (捺底, na di).
 
 <figure class="full-size">
   <img src="/tea/posts/factory-1-peach-shaped-teapot-without-a-seal/08.webp" alt="Pressed-in base of the teapot" width="1200" height="900" loading="lazy" decoding="async" />
