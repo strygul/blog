@@ -19,7 +19,7 @@ This is an English translation of <a href="https://www.teapotway.com/%e7%b4%ab%e
 <b>Name:</b> Engraved Xu Bian (陶刻虛扁)<br />
 <b>Made by:</b> Mao Yinghong (毛映紅)<br />
 <b>Clay:</b> Hongni (紅泥)<br />
-<b>Period:</b> 1988 (Wuchen year, 戊辰年), White Label period<br />
+<b>Period:</b> 1988 (wuchen year, 戊辰年), White Label period<br />
 <b>Filter:</b> Single hole<br />
 <b>Capacity:</b> About 100 ml<br />
 <b>Engraving:</b> Li Bai (李白), “Quiet Night Thoughts” (靜夜思) / landscape<br />
