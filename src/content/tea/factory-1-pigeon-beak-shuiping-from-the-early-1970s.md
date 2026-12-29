@@ -83,7 +83,7 @@ Below is Master Gu’s 1966 design drawing for the variant Shuiping (the Pigeon-
   <figcaption>Master Gu’s design drawing for the Pigeon-Beak, 1966</figcaption>
 </figure>
 
-Below is the drawing as corrected by Master Gu in 1977. Fellow collectors can compare the lid shape and spout from before 1977 with the form after Master Gu’s correction. Before the correction, the lid is flatter and the spout more slender. After it, the lid is more domed and the spout shorter and stouter. This is the most obvious difference between the two. (Note: the images of the drawings come from the “Early Teapot Reference” Facebook page (早期壺事典參, Zaoqi Hu Shi Dian Can).)
+Below is the drawing as corrected by Master Gu in 1977. Fellow collectors can compare the lid shape and spout from before 1977 with the form after Master Gu’s correction. Before the correction, the lid is flatter and the spout more slender. After it, the lid is more domed and the spout shorter and stouter. This is the most obvious difference between the two. (Note: the images of the drawings come from the “Early Teapot Encyclopaedia ‘Three’” Facebook page (早期壺事典參, Zaoqi Hu Shi Dian Can).)
 
 <figure class="full-size">
   <img src="/tea/posts/factory-1-pigeon-beak-shuiping-from-the-early-1970s/12.webp" alt="Master Gu’s corrected drawing of the Pigeon-Beak, 1977" width="845" height="1200" loading="lazy" decoding="async" />
