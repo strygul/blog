@@ -28,7 +28,7 @@ This is an English translation of <a href="https://www.teapotway.com/%e5%ae%9c%e
 
 ## A Closer Look
 
-The 1970s Large Magnolia is another zisha teapot shape that collectors love. It is handsome and imposing, with crisp shoulder lines and a full, spirited body. It was still made in later years, but with some differences in the arrangement of the flowers and leaves and in technique. In the early 1980s, at the request of Hong Kong merchants, the shape was mostly made as the little 200 ml Small Magnolia, which is even more adorable.
+The 1970s Large Magnolia is another zisha teapot shape that collectors love. It is handsome and imposing, with crisp shoulder lines and a full, spirited body. It was still made in later years, but with some differences in the arrangement of the flowers and leaves and in technique. In the early 1980s, at the request of Hong Kong merchants, a small 200 ml version, the Small Magnolia, was made as well; it is even more adorable.
 
 I have seen Large Magnolias by several makers, and this one with the seal I can’t read has the best workmanship of them all. Unfortunately I have never managed to decipher the name on the seal, so all I could do was buy it, original box and all, and study it at leisure.
 
