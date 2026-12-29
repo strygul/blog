@@ -28,7 +28,7 @@ This is an English translation of <a href="https://www.teapotway.com/%e5%ae%9c%e
 
 ## About the Potter
 
-Wu Liangping, a woman, is a well-known craftsperson of the Zisha Craft Factory. Born in Yixing, Jiangsu, in 1941, she joined the factory in 1958 and studied under Zhu Kexin (朱可心). She excels at huahuo (花貨, naturalistic ware) teapots. Besides the Xiao Ying, her work includes the Yuan Jun (圓君壺), Butterflies in Love with Flowers (蝶戀花, Die Lian Hua), Herald of Spring (報春壺, Bao Chun), Large Shang He Mei (大上合梅) and Large Magnolia (大玉蘭). Her commercial teapots are not only well made but also exceptionally full of spirit. Factory teapot enthusiasts love them and compete to collect them.
+Wu Liangping, a woman, is a well-known craftsperson of the Zisha Craft Factory. Born in Yixing, Jiangsu, in 1941, she joined the factory in 1958 and studied under Zhu Kexin (朱可心). She excels at huahuo (花貨, naturalistic ware) teapots. Besides the Xiao Ying, her work includes the Yuan Jun (圓君壺), Butterflies in Love with Flowers (蝶戀花, Die Lian Hua), Heralds Spring (報春壺, Bao Chun), Large Shang He Mei (大上合梅) and Large Magnolia (大玉蘭). Her commercial teapots are not only well made but also exceptionally full of spirit. Factory teapot enthusiasts love them and compete to collect them.
 
 ## A Closer Look
 
