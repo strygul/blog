@@ -27,9 +27,9 @@ This is an English translation of <a href="https://www.teapotway.com/%e7%b4%ab%e
 <b>Handle seal:</b> Zouqi (奏奇)
 </p>
 
-Pan Zouqi was an early teapot-making craftsperson at Factory 1, born in September 1954 in the city of Panyang (潘陽). Pan graduated from Dingshu Middle School in Yixing in 1970 and entered the Zisha Craft Factory in 1972, studying under Senior Craft Artist Gao Lijun (高麗君) for three years. In 1992 Pan became a pupil of Arts and Crafts Master Xie Manlun (謝曼倫), and in 1993 took part in professional training at the China Academy of Arts and Crafts (中國工藝美術學院).
+Pan Zouqi was an early teapot-making craftsperson at Factory 1, born in September 1954 in the city of Panyang (潘陽) [Translator’s note: probably a typo for 瀋陽, Shenyang]. Pan graduated from Dingshu Middle School in Yixing in 1970 and entered the Zisha Craft Factory in 1972, studying under Senior Craft Artist Gao Lijun (高麗君) for three years. In 1992 Pan became a pupil of Arts and Crafts Master Xie Manlun (謝曼倫), and in 1993 took part in professional training at the China Academy of Arts and Crafts (中國工藝美術學院).
 
-The Ba Gua teapot was originally called Si Fang Ce Jiao (四方側角, roughly “square with side angles”) and is another of zisha’s traditional shapes. It belongs to the many-angled wares: the body is both round and angular, and takes its name from its resemblance to the eight trigrams. The mouth is far from easy to make. The lid has to fit whichever way it is turned, without tilting or lifting, and not many of the factory’s Ba Gua teapots are beautifully made.
+The Ba Gua teapot was originally called Si Fang Ce Jiao (四方側角, roughly “square with bevelled corners”) and is another of zisha’s traditional shapes. It belongs to the many-angled wares: the body is both round and angular, and takes its name from its resemblance to the eight trigrams. The mouth is far from easy to make. The lid has to fit whichever way it is turned, without tilting or lifting, and not many of the factory’s Ba Gua teapots are beautifully made.
 
 Pan Zouqi’s Ba Gua counts as a handsome one. Although the lid does inevitably lift a little in certain positions, the proportions of body and spout are really lovely.
 
