@@ -71,13 +71,13 @@ Below is a brief explanation of jiazi ni in English, written some time ago with 
 
 ### 3. Niangao Clay (年糕土)
 
-Niangao clay (niangao tu, “rice cake clay”), commonly seen in the early 1980s, is a clay that existed only briefly at Factory 1, from approximately the late 1970s to around 1985. Its fired colour lies between qingshuini and hongni. It is strongly clayey and not suited to making large teapots, so most pieces are small. The texture of niangao clay is fine and dense, with a sense of weight. After seasoning, the colour turns gentle and moist and it feels like cream or butter to the touch. People love it for this colour and quality, so like niangao, the New Year rice cake. Depending on whether the firing temperature was high or low, the clay turns out more purple or more red.
+Niangao clay (niangao tu, “rice cake clay”), commonly seen in the early 1980s, is a clay that existed only briefly at Factory 1, from approximately the late 1970s to around 1985. Its fired colour lies between qingshuini and hongni. It has a strong character and is not suited to making large teapots, so most pieces are small. The texture of niangao clay is fine and dense, with a sense of weight. After seasoning, the colour turns gentle and moist and it feels like cream or butter to the touch. People love it for this colour and quality, so like niangao, the New Year rice cake. Depending on whether the firing temperature was high or low, the clay turns out more purple or more red.
 
 A fellow collector once tested the elements in the clay with a spectrometer. The iron content was around 10,000–13,000 ppm, close to that of hongni from before the 1980s (hongni from after the mid-1980s has around 6,000 ppm of iron), so it should belong to the hongni family (zisha qingshuini has an iron content of around 4,700–6,300 ppm).
 
 There is no real documentary evidence for where niangao clay came from. There are roughly two theories, “raw ore” and “blend”, each with its supporters, and I won’t go into them further here. As far as we know at present, two clays are classed as niangao clay: one with black specks in it and one without. The one with black specks has an iron content as high as 16,000–17,000 ppm and also contains manganese, so it should be a blend (hongni contains no manganese). So the raw-ore and blend theories may both be right. But the name “niangao clay” did not exist in the factory, and what Taiwanese collectors call niangao clay may include two different clays from the early 1980s that are similar in texture but not the same.
 
-Senior collectors also went to Dingshan to ask potters who had worked in the factory at the time, such as the craft artists Jiang Jianxiang (江建祥), Yao Zhiyuan (姚志源) and Chen Guoliang (陳國良). When they saw this clay, they all said it was hongni, only that it had been made by recycling the offcuts left after the clay slabs were trimmed during teapot making, then re-blending and refining them. It is therefore a mixture of different hongni from many batches, and after being reformulated it also became fine in mesh and strongly clayey.
+Senior collectors also went to Dingshan to ask potters who had worked in the factory at the time, such as the craft artists Jiang Jianxiang (江建祥), Yao Zhiyuan (姚志源) and Chen Guoliang (陳國良). When they saw this clay, they all said it was hongni, only that it had been made by recycling the offcuts left after the clay slabs were trimmed during teapot making, then re-blending and refining them. It is therefore a mixture of different hongni from many batches, and after being reformulated it also became fine in mesh and strong in character.
 
 <figure class="full-size">
   <img src="/tea/posts/a-brief-introduction-to-the-clays-of-yixing-factory-1/04.webp" alt="Niangao clay" width="1200" height="900" loading="lazy" decoding="async" />
@@ -95,7 +95,7 @@ Because qingshuini was felt to be not composed enough in texture and colour, wit
 
 ### 5. Xiao Hongni (小紅泥)
 
-The hongni used by the Zisha Craft Factory in the 1960s and 1970s is commonly known as xiao hongni, “little red clay”. It came mainly from Chuanbu (川埠) and Zhaozhuang (趙莊山). The clay is hard and the colour orange-red, and it is a very fine red clay. It ran short in the late 1970s.
+The hongni used by the Zisha Craft Factory in the 1960s and 1970s is commonly known as xiao hongni, “little red clay”. It came mainly from Chuanbu (川埠) and Zhaozhuangshan (趙莊山). The clay is hard and the colour orange-red, and it is a very fine red clay. It ran short in the late 1970s.
 
 <figure class="full-size">
   <img src="/tea/posts/a-brief-introduction-to-the-clays-of-yixing-factory-1/06.webp" alt="Xiao hongni" width="1200" height="900" loading="lazy" decoding="async" />
@@ -104,7 +104,7 @@ The hongni used by the Zisha Craft Factory in the 1960s and 1970s is commonly kn
 
 ### 6. Huanglongshan Hongni (黃龍山紅泥)
 
-In the 1980s, because the output of red clay from Chuanbu and Zhaozhuang was poor, red clay ore was mined from Huanglongshan instead. But since its fired colour is less vivid than that of xiao hongni, red iron powder was added to enhance the colour.
+In the 1980s, because the output of red clay from Chuanbu and Zhaozhuangshan was poor, red clay ore was mined from Huanglongshan instead. But since its fired colour is less vivid than that of xiao hongni, red iron powder was added to enhance the colour.
 
 <figure class="full-size">
   <img src="/tea/posts/a-brief-introduction-to-the-clays-of-yixing-factory-1/07.webp" alt="Huanglongshan hongni" width="1200" height="900" loading="lazy" decoding="async" />
@@ -137,7 +137,7 @@ Nei zi wai hong means “purple inside, red outside”. Its feature is a body of
 >
 > What “Nei Zi Wai Hong” Means that these pots are made of Zi Sha/purple clay but are coated on the outer surface with a fine red clay. Sometimes the insides of the pots were coated as well. This type of Nei Zi Wai Hong workflow can be found since the late Qing to early ROC period. But after Factory 1 was established, only until the middle of the 1970s, then this workflow became prevalent. This is because the market at that time prized red clay pots, and as red clay was more expensive than purple clay, Factory 1 started collecting the finest red suspension during clay refining and used it to coat the outside of purple clay vessels. These Nei Zi Wai Hong vessels started appearing in large amounts during the Green Label era. After the Green Label era, due to the opening of newer mines and the use of chemical additions, the Nei Zi Wai Hong pots ceased, making it a specific characteristic of the Green Label era.
 
-Note: the English text is excerpted from the Facebook page “Encyclopaedia of Early Teapots 2” (早期壺事典二).
+Note: the English text is excerpted from the Facebook page “Early Teapot Encyclopaedia ‘Two’” (早期壺事典二).
 
 <figure class="full-size">
   <img src="/tea/posts/a-brief-introduction-to-the-clays-of-yixing-factory-1/10.webp" alt="Nei zi wai hong" width="1200" height="900" loading="lazy" decoding="async" />
