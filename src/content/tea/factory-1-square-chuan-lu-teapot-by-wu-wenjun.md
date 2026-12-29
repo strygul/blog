@@ -16,7 +16,7 @@ This is an English translation of <a href="https://www.teapotway.com/%e7%b4%ab%e
 </div>
 
 <p class="collection-details">
-<b>Name:</b> Square Chuan Lu (四方傳爐, “Passing the Censer”)<br />
+<b>Name:</b> Square Chuan Lu (四方傳爐, “Censer”)<br />
 <b>Made by:</b> Wu Wenjun (吳雯君)<br />
 <b>Clay:</b> Pin zini (拼紫泥, blended purple clay)<br />
 <b>Period:</b> Late 1980s (White Label period)<br />
