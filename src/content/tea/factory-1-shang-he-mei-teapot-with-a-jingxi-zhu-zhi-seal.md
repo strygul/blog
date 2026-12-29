@@ -51,7 +51,7 @@ Lid seal: 荊溪朱製 (Jingxi Zhu Zhi).
   <img src="/tea/posts/factory-1-shang-he-mei-teapot-with-a-jingxi-zhu-zhi-seal/05.webp" alt="Jingxi Zhu Zhi seal on the lid" width="1200" height="805" loading="lazy" decoding="async" />
 </figure>
 
-Base seal: 愛平 (Ai Ping).
+Handle seal: 愛平 (Ai Ping). [Translator’s note: the original caption says “base seal”.]
 
 <figure class="full-size">
   <img src="/tea/posts/factory-1-shang-he-mei-teapot-with-a-jingxi-zhu-zhi-seal/06.webp" alt="Ai Ping seal" width="1200" height="805" loading="lazy" decoding="async" />
