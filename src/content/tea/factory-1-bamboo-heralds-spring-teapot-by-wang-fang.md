@@ -16,7 +16,7 @@ This is an English translation of <a href="https://www.teapotway.com/%e7%ab%b9%e
 </div>
 
 <p class="collection-details">
-<b>Name:</b> Bamboo Heralds Spring (竹報春, Zhu Bao Chun) / Jar-Shaped Bamboo Joint (肖罌竹節, Xiao Ying Zhu Jie)<br />
+<b>Name:</b> Bamboo Heralds Spring (竹報春, Zhu Bao Chun) / Xiao Ying Zhu Jie (肖罌竹節, “Jar-Shaped Bamboo Joint”)<br />
 <b>Made by:</b> Wang Fang (王芳)<br />
 <b>Title:</b> National-level Craft Artist<br />
 <b>Clay:</b> Zini (紫泥, purple clay)<br />
@@ -34,7 +34,7 @@ The Heralds Spring teapot comes from Zhu Kexin (朱可心), the great master of 
   <img src="/tea/posts/factory-1-bamboo-heralds-spring-teapot-by-wang-fang/02.webp" alt="Factory 1 Bamboo Heralds Spring Teapot by Wang Fang, view 2" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
-Compared with the Plum Blossom and Cherry Blossom versions, Bamboo Heralds Spring, also known as Jar-Shaped Bamboo Joint, is seen less often, and finding one with good spirit and presence is harder still. This time I came across this one. It is a commercial teapot from the Laser Label period, and some of its applied bamboo leaves are damaged, but the overall spirit and workmanship are still very good, and I’m really looking forward to seeing how it turns out after seasoning.
+Compared with the Plum Blossom and Cherry Blossom versions, Bamboo Heralds Spring, also known as Xiao Ying Zhu Jie, is seen less often, and finding one with good spirit and presence is harder still. This time I came across this one. It is a commercial teapot from the Laser Label period, and some of its applied bamboo leaves are damaged, but the overall spirit and workmanship are still very good, and I’m really looking forward to seeing how it turns out after seasoning.
 
 <figure class="full-size">
   <img src="/tea/posts/factory-1-bamboo-heralds-spring-teapot-by-wang-fang/03.webp" alt="Factory 1 Bamboo Heralds Spring Teapot by Wang Fang, view 3" width="1200" height="900" loading="lazy" decoding="async" />
