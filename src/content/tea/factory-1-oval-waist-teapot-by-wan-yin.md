@@ -1,5 +1,5 @@
 ---
-title: "Factory 1 Oval-Waist Teapot by Wan Yin"
+title: "Factory 1 Oval-Waist Teapot by Cui Wanyin"
 pubDate: "2021-08-06"
 category:
   - "Tea"
@@ -23,7 +23,7 @@ This is an English translation of <a href="https://www.teapotway.com/%e5%ae%9c%e
 <b>Filter:</b> Single hole<br />
 <b>Capacity:</b> About 140 ml<br />
 <b>Lid seal:</b> None<br />
-<b>Handle seal:</b> 婉音 (Wan Yin)<br />
+<b>Handle seal:</b> 婉音 (Wanyin)<br />
 <b>Base seal:</b> 宜興名壺 (Yixing Ming Hu, “Famous Teapot of Yixing”)
 </p>
 
@@ -38,15 +38,15 @@ As I remember it, the early-1980s Oval-Waist came either with a “Yixing Ming H
 The Oval-Waist usually seen holds 140 ml, but I also recall one about the size of the 1982 miniatures (82小品), at around 100 ml.
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-oval-waist-teapot-by-wan-yin/02.webp" alt="Factory 1 Oval-Waist Teapot by Wan Yin, view 2" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-oval-waist-teapot-by-wan-yin/02.webp" alt="Factory 1 Oval-Waist Teapot by Cui Wanyin, view 2" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-oval-waist-teapot-by-wan-yin/03.webp" alt="Factory 1 Oval-Waist Teapot by Wan Yin, view 3" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-oval-waist-teapot-by-wan-yin/03.webp" alt="Factory 1 Oval-Waist Teapot by Cui Wanyin, view 3" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-oval-waist-teapot-by-wan-yin/04.webp" alt="Factory 1 Oval-Waist Teapot by Wan Yin, view 4" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-oval-waist-teapot-by-wan-yin/04.webp" alt="Factory 1 Oval-Waist Teapot by Cui Wanyin, view 4" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 The foot ring and the seal “Yixing Ming Hu” (宜興名壺).
@@ -56,7 +56,7 @@ The foot ring and the seal “Yixing Ming Hu” (宜興名壺).
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-oval-waist-teapot-by-wan-yin/06.webp" alt="Factory 1 Oval-Waist Teapot by Wan Yin, view 6" width="1183" height="885" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-oval-waist-teapot-by-wan-yin/06.webp" alt="Factory 1 Oval-Waist Teapot by Cui Wanyin, view 6" width="1183" height="885" loading="lazy" decoding="async" />
 </figure>
 
 The working method inside the pot, and the single-hole outlet.
@@ -65,10 +65,10 @@ The working method inside the pot, and the single-hole outlet.
   <img src="/tea/posts/factory-1-oval-waist-teapot-by-wan-yin/07.webp" alt="Inside of the pot with its single-hole outlet" width="900" height="1200" loading="lazy" decoding="async" />
 </figure>
 
-The seal under the handle, “Wan Yin” (婉音).
+The seal under the handle, “Wanyin” (婉音).
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-oval-waist-teapot-by-wan-yin/08.webp" alt="Wan Yin seal under the handle" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-oval-waist-teapot-by-wan-yin/08.webp" alt="Wanyin seal under the handle" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 The craft and feel of the lid’s interior.
@@ -97,7 +97,7 @@ Jiazi ni, also known as black-star clay (黑星土) or black-star sand (黑星�
 
 In the 1970s Factory 1 used large quantities of clay, especially the natural-ore qingshuini (清水泥, pure zisha clay). But its texture was felt to lack depth and variety, and there was also a wish to improve the properties of the clay of the time so that teapots could be made quickly and in volume. So the factory began to research making teapots from blended clays, and this led to what became black-star clay (jiazi ni). It was first tried out in the late 1970s, and at first collectors did not take to it: it looked like black spots of mould. Who would have thought that after the mid-1980s it would become hugely popular instead, because its texture and the way it changed with seasoning were so satisfying: a deep, full colour that turns springy, translucent, warm and smooth with use.
 
-This clay was used in large quantities for commercial teapots mainly from about 1976 to 1985, and was also among the clays used for the studio teapots of the time. The years 1982 to 1985 happen to be the golden age when factory teapots made their great leap forward, and jiazi ni, arriving at just the right moment, gave the zisha teapots of that era an even more distinct character and charm. From 1986 onwards, perhaps because jiazi ni could no longer be blended to look as it had, or because the blending method had changed, the factory switched to what is called pin zini (拼紫泥, blended purple clay). (In fact, within Factory 1 jiazi ni was also called pin zini.) Jiazi ni therefore has a clear period character of its own in the history of the clays used at Yixing Factory 1. As both belong to pin zini, you can still see zini with a slight touch of black sand here and there in the White Label period.
+This clay was used in large quantities for commercial teapots mainly from about 1976 to 1985, and was also among the clays used for the master teapots of the time. The years 1982 to 1985 happen to be the golden age when factory teapots made their great leap forward, and jiazi ni, arriving at just the right moment, gave the zisha teapots of that era an even more distinct character and charm. From 1986 onwards, perhaps because jiazi ni could no longer be blended to look as it had, or because the blending method had changed, the factory switched to what is called pin zini (拼紫泥, blended purple clay). (In fact, within Factory 1 jiazi ni was also called pin zini.) Jiazi ni therefore has a clear period character of its own in the history of the clays used at Yixing Factory 1. As both belong to pin zini, you can still see zini with a slight touch of black sand here and there in the White Label period.
 
 ### About Jia-Zi Clay (Black Star Sand)
 
