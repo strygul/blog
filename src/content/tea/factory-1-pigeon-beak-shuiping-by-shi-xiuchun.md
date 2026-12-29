@@ -89,7 +89,7 @@ The photo below is Gu Jingzhou’s 1966 design drawing for the variant Shuiping 
   <figcaption>Gu Jingzhou’s 1966 design drawing for the Pigeon-Beak</figcaption>
 </figure>
 
-The photo below is the drawing as Gu Jingzhou revised it in 1977. Have a look at how the lid shape and spout from before 1977 differ from the form after the revision. Before it, the lid is flatter and the spout longer and more slender; after it, the lid is more domed and the spout shorter and sturdier. This is the most obvious difference between the two. (Note: the images of the drawings come from the Facebook page Early Teapot Reference (早期壺事典參).)
+The photo below is the drawing as Gu Jingzhou revised it in 1977. Have a look at how the lid shape and spout from before 1977 differ from the form after the revision. Before it, the lid is flatter and the spout longer and more slender; after it, the lid is more domed and the spout shorter and sturdier. This is the most obvious difference between the two. (Note: the images of the drawings come from the Facebook page Early Teapot Encyclopaedia “Three” (早期壺事典參).)
 
 <figure class="full-size">
   <img src="/tea/posts/factory-1-pigeon-beak-shuiping-by-shi-xiuchun/13.webp" alt="Gu Jingzhou’s 1977 revised drawing of the Pigeon-Beak" width="845" height="1200" loading="lazy" decoding="async" />
