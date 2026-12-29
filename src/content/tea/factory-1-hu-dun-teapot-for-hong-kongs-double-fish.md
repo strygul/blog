@@ -45,7 +45,7 @@ The four big Hong Kong merchants who came to Yixing in the 1980s were Double Fis
   <img src="/tea/posts/factory-1-hu-dun-teapot-for-hong-kongs-double-fish/04.webp" alt="Factory 1 Hu Dun Teapot for Hong Kong’s Double Fish, view 4" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
-The workmanship inside the pot. You can clearly sense that the clay has a rather heavy character, which is a hallmark of niangao clay.
+The workmanship inside the pot. You can clearly sense that the clay has a rather strong character, which is a hallmark of niangao clay.
 
 <figure class="full-size">
   <img src="/tea/posts/factory-1-hu-dun-teapot-for-hong-kongs-double-fish/05.webp" alt="Workmanship inside the pot" width="1200" height="900" loading="lazy" decoding="async" />
