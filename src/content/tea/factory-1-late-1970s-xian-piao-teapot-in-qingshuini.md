@@ -52,7 +52,7 @@ Photo 2: the Green Label, with the rare square paper commodity inspection label 
   <img src="/tea/posts/factory-1-late-1970s-xian-piao-teapot-in-qingshuini/03.webp" alt="Green Label and square paper commodity inspection label" width="700" height="469" loading="lazy" decoding="async" />
 </figure>
 
-Photo 3: the base seal 中國宜興 (Zhong Guo Yixing), in the seldom-seen “double Zhong” (雙中) four-character version.
+Photo 3: the base seal 中國宜興 (Zhong Guo Yixing), in the seldom-seen “double Zhong” (雙中) four-character version. [Translator’s note: the original calls the same seal “key Zhong” in the details above.]
 
 <figure class="full-size">
   <img src="/tea/posts/factory-1-late-1970s-xian-piao-teapot-in-qingshuini/04.webp" alt="Four-character Zhong Guo Yixing base seal" width="700" height="469" loading="lazy" decoding="async" />
