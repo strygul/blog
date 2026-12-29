@@ -29,7 +29,7 @@ This is an English translation of <a href="https://www.teapotway.com/%e5%ae%9c%e
 
 ## About the Potter
 
-Yun Yiping, a woman, was born in Yixing in 1954 and is a veteran Craft Artist. She joined the Yixing Zisha Craft Factory in 1972 and learned teapot making from He Daohong (何道洪), a China Ceramic Art Master. Her fundamentals are solid and her workmanship is fine. From the late 1970s to the early 1980s she took part in producing many kinds of huahuo (花貨, naturalistic ware) factory teapots, and her products and works are much loved by collectors. In the late 1980s she went on to further study on the form-design diploma course of the Ceramic Design Department at the Central Academy of Arts and Crafts. She has a rich professional knowledge of arts and crafts theory and of form design.
+Yun Yiping, a woman, was born in Yixing in 1954 and is a veteran Craft Artist. She joined the Yixing Zisha Craft Factory in 1972 and learned teapot making from He Daohong (何道洪), a China Ceramic Art Master. Her fundamentals are solid and her workmanship is fine. From the late 1970s and early 1980s onwards she took part in producing many kinds of huahuo (花貨, naturalistic ware) factory teapots, and her products and works are much loved by collectors. In the late 1980s she went on to further study on the form-design diploma course of the Ceramic Design Department at the Central Academy of Arts and Crafts. She has a rich professional knowledge of arts and crafts theory and of form design.
 
 ## The History Behind the Shape
 
@@ -45,7 +45,7 @@ The Hong Kong merchants had several core reasons for scaling down naturalistic w
 
 ## Beauty and Meaning
 
-The shape belongs to the “Heralding Spring” (報春壺, Bao Chun) series designed in the 1970s by the master Zhu Kexin (朱可心), one of the Seven Veteran Artists of zisha. Cherry blossom heralding spring carries the meaning “spring returns to the earth and all things sprout anew”, a symbol of the tenacious life force that does not fear the chill of early spring and breaks from the bud into bloom. Scaled down, the teapot perfectly recreates, in a space of only 160 ml, the grand spirit of defying the snow to welcome the spring.
+The shape belongs to the “Heralds Spring” (報春壺, Bao Chun) series designed in the 1970s by the master Zhu Kexin (朱可心), one of the Seven Veteran Artists of zisha. Cherry blossom heralding spring carries the meaning “spring returns to the earth and all things sprout anew”, a symbol of the tenacious life force that does not fear the chill of early spring and breaks from the bud into bloom. Scaled down, the teapot perfectly recreates, in a space of only 160 ml, the grand spirit of defying the snow to welcome the spring.
 
 <figure class="full-size">
   <img src="/tea/posts/factory-1-small-cherry-blossom-teapot-by-yun-yiping/02.webp" alt="Factory 1 Small Cherry Blossom Teapot by Yun Yiping, view 2" width="1200" height="900" loading="lazy" decoding="async" />
