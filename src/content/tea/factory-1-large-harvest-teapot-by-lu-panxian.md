@@ -33,7 +33,7 @@ Lü Panxian, female, is a veteran artist of the early Zisha Craft Factory. She j
 
 ## A Closer Look
 
-The Harvest teapot, popularly known as the Squirrel and Grapes teapot, was originally called the “Ample Clothing and Food” teapot (豐衣足食壺, Feng Yi Zu Shi). Grapes and squirrels as symbols of a bountiful harvest were already used to decorate zisha teapots back in the Qing dynasty, so this is a very classic, traditional design. The Zisha Craft Factory’s prototype came from the Feng Yi Zu Shi teapot made by Zhu Kexin, and it became one of the most enduring shapes in all the factory’s years of commercial production.
+The Harvest teapot, popularly known as the Squirrel and Grapes teapot, was originally called the “Ample Food and Clothing” teapot (豐衣足食壺, Feng Yi Zu Shi). Grapes and squirrels as symbols of a bountiful harvest were already used to decorate zisha teapots back in the Qing dynasty, so this is a very classic, traditional design. The Zisha Craft Factory’s prototype came from the Feng Yi Zu Shi teapot made by Zhu Kexin, and it became one of the most enduring shapes in all the factory’s years of commercial production.
 
 Among the Large Harvest teapots made by the Zisha Craft Factory in the 1960s and 1970s, those by Lü Panxian rank very high in both craftsmanship and reputation. They are every bit as good as those of her contemporary Ni Shunsheng (倪順生), if not better.
 
@@ -85,7 +85,7 @@ The workmanship inside the pot, and the net filter.
   <img src="/tea/posts/factory-1-large-harvest-teapot-by-lu-panxian/11.webp" alt="Workmanship and net filter inside the pot" width="675" height="1200" loading="lazy" decoding="async" />
 </figure>
 
-The base is a pressed-in base (捺底, na di) with the seal 中國宜興 (Zhong Guo Yixing).
+The base is a pressed base (捺底, na di) with the seal 中國宜興 (Zhong Guo Yixing).
 
 <figure class="full-size">
   <img src="/tea/posts/factory-1-large-harvest-teapot-by-lu-panxian/12.webp" alt="Pressed-in base with the 中國宜興 seal" width="1200" height="900" loading="lazy" decoding="async" />
