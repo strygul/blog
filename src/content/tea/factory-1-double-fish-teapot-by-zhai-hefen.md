@@ -5,7 +5,7 @@ category:
   - "Tea"
   - "Teapots"
   - "Yixing"
-description: "A 1998 Double Fish teapot by Zhai Hefen, daughter-in-law of Shao Zhonghe, from the Factory 1 studio pots commissioned by Tiandi Fangyuan magazine."
+description: "A 1998 Double Fish teapot by Zhai Hefen, daughter-in-law of Shao Zhonghe, from the Factory 1 master teapots commissioned by Tiandi Fangyuan magazine."
 heroImage: "../../../public/tea/posts/factory-1-double-fish-teapot-by-zhai-hefen/01.webp"
 ---
 
@@ -29,9 +29,9 @@ This is an English translation of <a href="https://www.teapotway.com/%e9%9b%99%e
 
 Zhai Hefen is the daughter-in-law of the well-known zisha artist Shao Zhonghe (邵仲和), whose art name is Bantao (半陶). Born into a family of potters in May 1957, she joined the Yixing Zisha Craft Factory in 1976 and studied teapot design and making under the Senior Craft Artists Xu Chengquan (許成權) and Ding Hongshun (丁洪順). In 1987 she took further training in form design with the Central Academy of Arts and Crafts, and later joined Ji Yishun’s (季益順) teapot art centre in the factory’s research studio, where she devoted herself to study and creative work. Her pots have been published many times in teapot magazines. They are rich in meaning, strong in character and finely made, have won a good deal of praise, and are much loved and collected.
 
-This pot is from a batch Zhai Hefen made in 1998, while at Factory 1, at the invitation of Tiandi Fangyuan (天地方圓) magazine. Factory 1 began to decline in the late 1990s. The business was in crisis and the factory teapots were not looking good, so outside merchants tended to pick out capable potters and have them make studio teapots.
+This pot is from a batch Zhai Hefen made in 1998, while at Factory 1, at the invitation of Tiandi Fangyuan (天地方圓) magazine. Factory 1 began to decline in the late 1990s. The business was in crisis and the factory teapots were not looking good, so outside merchants tended to pick out capable potters and have them make master teapots.
 
-In the late 1990s (around 1996–1998), Tiandi Fangyuan distributed a series of Factory 1 studio teapots. The potters who took part included:
+In the late 1990s (around 1996–1998), Tiandi Fangyuan distributed a series of Factory 1 master teapots. The potters who took part included:
 
 - Zhai Hefen (半陶兒媳, “daughter-in-law of Bantao”)
 - Zhou Taosen (周陶森; Zhou Daosheng, 周道生)
@@ -52,9 +52,9 @@ In the late 1990s (around 1996–1998), Tiandi Fangyuan distributed a series of 
 - Xu Xiaoping (徐小平)
 - …and others
 
-Over those three years, roughly six or seven thousand studio teapots were made in total, and many of them were published in Tiandi Fangyuan at the time. Put simply, these studio teapots were made by Factory 1 potters, from Factory 1 clay, and fired in Factory 1 kilns. This, too, is a zisha teapot of true Factory 1 blood.
+Over those three years, roughly six or seven thousand master teapots were made in total, and many of them were published in Tiandi Fangyuan at the time. Put simply, these master teapots were made by Factory 1 potters, from Factory 1 clay, and fired in Factory 1 kilns. This, too, is a zisha teapot of true Factory 1 blood.
 
-The studio teapots of those years were made by copying a model pot by a Senior Craft Artist. Each potter made around twenty or thirty of each design per batch, and the pots were then published in Tiandi Fangyuan. The numbers were not large, but these were all choice pieces of their time. And while the young potters were then mostly Craft Artists of the entry grade or Assistant Craft Artists, most of them now hold the rank of Senior Craft Artist or Craft Artist.
+The master teapots of those years were made by copying a model pot by a Senior Craft Artist. Each potter made around twenty or thirty of each design per batch, and the pots were then published in Tiandi Fangyuan. The numbers were not large, but these were all choice pieces of their time. And while the young potters were then mostly Craft Artists of the entry grade or Assistant Craft Artists, most of them now hold the rank of Senior Craft Artist or Craft Artist.
 
 <figure class="full-size">
   <img src="/tea/posts/factory-1-double-fish-teapot-by-zhai-hefen/02.webp" alt="Factory 1 Double Fish Teapot by Zhai Hefen, view 2" width="1200" height="903" loading="lazy" decoding="async" />
