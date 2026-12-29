@@ -27,7 +27,7 @@ This is an English translation of <a href="https://www.teapotway.com/%e7%b4%ab%e
 <b>Handle seal:</b> 趙 (Zhao)
 </p>
 
-Zhao Haoming was a craftsperson at Factory 1 from the late 1980s onwards who mainly produced square ware (方貨, fang huo). The shapes most often seen are the Hexagonal Dragon and Phoenix, the Ji Le (吉樂) and the Yang Xian (陽羨). Zhao was probably one of the Factory 1 potters who specialised in square ware, and a rather accomplished one: all of these square teapots reach a certain standard. No other personal details are known.
+Zhao Haoming was a craftsperson at Factory 1 from the late 1980s onwards who mainly produced square ware (方貨, fang huo). The shapes most often seen are the Hexagonal Dragon and Phoenix, the Ji Le (吉樂) and the Yangxian (陽羨). Zhao was probably one of the Factory 1 potters who specialised in square ware, and a rather accomplished one: all of these square teapots reach a certain standard. No other personal details are known.
 
 The Hexagonal Dragon and Phoenix is a type of angular zisha ware. It is formed by joining slabs: the clay slab is cut into the shapes of the various parts, which are then joined one by one, so there are joining marks at every corner inside the pot. Among factory teapots this is one of the more difficult shapes, because the form and spirit of the pot still have to be kept after the slabs are joined. Being able to make this shape at all is no small thing.
 
