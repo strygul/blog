@@ -16,7 +16,7 @@ This is an English translation of <a href="https://www.teapotway.com/%e7%b4%ab%e
 </div>
 
 <p class="collection-details">
-<b>Name:</b> Bamboo Heralds Spring (竹報春, Zhu Bao Chun) / Xiao Ying Zhu Jie (肖罌竹節)<br />
+<b>Name:</b> Bamboo Heralds Spring (竹報春, Zhu Bao Chun) / Xiao Ying Zhu Jie (肖罌竹節, “Jar-Shaped Bamboo Joint”)<br />
 <b>Made by:</b> Guo Guifang (郭桂芳)<br />
 <b>Clay:</b> Pin zini (拼紫泥, blended purple clay)<br />
 <b>Period:</b> Late 1980s<br />
