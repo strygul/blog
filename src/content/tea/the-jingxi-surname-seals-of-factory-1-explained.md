@@ -41,7 +41,7 @@ Now let’s look again at the combinations of seals we have seen on jiazi ni pot
 2. 宜興紫砂 (Yixing Zisha) base seal + name seal on the lid, from a lead-type or wooden stamp. 1978–1980 (mostly paired with a lead-type lid seal).
 3. Name seal with a double border, on the base only. 1976–79 (mostly large pots; after 1980 the older craftspeople went on using it, while new apprentices entering the factory no longer did).
 4. Name seal cut in stone, on the base only. 1979–85 (a small number were signed this way, mostly master teapots).
-5. 孟臣 (Mengchen) small seal. 1979–81 (a transitional seal between the 中國宜興 seal and the Jingxi surname seal, mainly on small pots).
+5. 孟臣 (Mengchen) small seal. 1979–81 (a transitional seal between the 中國宜興 seal and the Jingxi surname seal, mainly on miniatures).
 6. 宜興茗壺 (Yixing Ming Hu, “Yixing teapot”) small base seal. 1979–81 (with the maker’s small seal on the handle or lid).
 7. Unsealed pots, with no seal anywhere. 1979–1981 (this batch was probably purely handmade work produced in small numbers by the research studio).
 8. Jingxi surname base seal + lead-type name seal. 1980–82 (after 1982 lead-type lid seals are rare, or the clay is no longer black-star sand).
@@ -61,11 +61,11 @@ Now let’s look again at the combinations of seals we have seen on jiazi ni pot
 From this we can see how seals were used on factory teapots from the early to mid-1980s:
 
 - **Name seals:** mostly used by the older craftspeople and on master teapots.
-- **孟臣 (Mengchen):** mostly used on small pots (for example the 1982 small pots).
+- **孟臣 (Mengchen):** mostly used on miniatures (for example the 1982 miniatures).
 - **雙魚藝瓷 (Shuang Yu Yi Ci):** pots ordered by Hong Kong merchants.
 - **Verse marks:** mostly ordered by Professor Luo.
 
-The seals above are mostly on fine pots, small pots and master teapots.
+The seals above are mostly on fine pots, miniatures and master teapots.
 
 - 中國宜興 (Zhong Guo Yixing)
 - 宜興紫砂 (Yixing Zisha)
