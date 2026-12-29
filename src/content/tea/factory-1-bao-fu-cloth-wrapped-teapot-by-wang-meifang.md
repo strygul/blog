@@ -29,7 +29,7 @@ This is an English translation of <a href="https://www.teapotway.com/%e7%b4%ab%e
 
 ## About the Potter
 
-Wang Meifang, a woman and a national-level Craft Artist, was born on 9 February 1968 into a zisha family in Yixing, Jiangsu. She is the granddaughter of Wang Baogen (汪寶根), a famous veteran zisha artist of the late Qing from Dingshu, Yixing. She joined Factory 1 in 1983 and studied under Jiang Jianxiang (江建翔) and Jiang Yan (蔣彥). In 1993 she attended a training course at the Central Academy of Arts and Crafts. Her zisha teapots have been published in magazines such as Tian Di Fang Yuan (天地方圓), Zi Yu Jin Sha (紫玉金砂) and Hu Jin (壺錦), and in books such as Dangdai Zisha Qunying (當代紫砂群英, “Leading Lights of Contemporary Zisha”).
+Wang Meifang, a woman and a national-level Craft Artist, was born on 9 February 1968 into a zisha family in Yixing, Jiangsu. She is the granddaughter of Wang Baogen (汪寶根), a famous veteran zisha artist of the late Qing from Dingshu, Yixing. She joined Factory 1 in 1983 and studied under Jiang Jianxiang (江建翔) and Jiang Yan (蔣彥). In 1993 she attended a training course at the Central Academy of Arts and Crafts. Her zisha teapots have been published in magazines such as Tiandi Fangyuan (天地方圓), Zi Yu Jin Sha (紫玉金砂) and Hu Jin (壺錦), and in books such as Dangdai Zisha Qunying (當代紫砂群英, “Leading Lights of Contemporary Zisha”).
 
 ## A Closer Look
 
@@ -40,11 +40,11 @@ Among Factory 1’s many zisha shapes, the Bao Fu belongs to the more high-end o
 - Square Bamboo (四方竹): 28.40 yuan
 - Shang Xin Qiao (上新橋): 20.80 yuan
 - Hexagonal Dragon and Phoenix (六方龍鳳): 73.71 yuan
-- Square Side-Corner / Square Ru Yi (四方側角/四方如意): 22.70 yuan
+- Square with Bevelled Corners / Square Ru Yi (四方側角/四方如意): 22.70 yuan
 - Squirrel and Grapes (松鼠葡萄): 28.40 yuan
 - Shun Zhu Bamboo (順竹): 28.40 yuan
 
-…So far, the most expensive of the popular shapes you commonly see is the Hexagonal Dragon and Phoenix at 73.71 yuan. But… the prices for the cloth-wrap shapes are… Bao Fu (113.40 yuan) and Yin Bao (印包, “Wrapped Seal”, 105.84 yuan): ex-factory prices that break straight through the 100-yuan mark. Clearly the cloth-wrap shapes weren’t easy to make, and of course there are far fewer of them.
+…So far, the most expensive of the popular shapes you commonly see is the Hexagonal Dragon and Phoenix at 73.71 yuan. But… the prices for the cloth-wrap shapes are… Bao Fu (113.40 yuan) and Yin Bao (印包, “Seal Wrap”, 105.84 yuan): ex-factory prices that break straight through the 100-yuan mark. Clearly the cloth-wrap shapes weren’t easy to make, and of course there are far fewer of them.
 
 Factory 1 had three Bao Fu shapes: the round-headed wrap in the Da Bin (大彬) style, the knotted wrap, and the Yin Bao.
 
