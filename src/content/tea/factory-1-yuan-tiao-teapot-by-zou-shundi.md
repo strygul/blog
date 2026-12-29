@@ -33,7 +33,7 @@ Zou Shundi was a potter at the Zisha Craft Factory, mainly involved in productio
 
 ## A Closer Look
 
-Niangao clay (年糕土), often seen in the early 1980s, is a clay that existed only briefly at Factory 1, from about the late 1970s to around 1985. Its fired colour falls between qingshuini (清水泥) and hongni (紅泥, red clay). It is a clay of heavy character and not suited to large teapots, so most examples are miniatures. Niangao clay is fine and dense in texture, with a sense of weight. After seasoning, its colour turns gentle and moist, and it feels like cream or soft fat to the touch. People love it for this look, like niangao (年糕, New Year rice cake). Depending on whether the kiln temperature was high or low, the clay turns out more purple or more red.
+Niangao clay (年糕土), often seen in the early 1980s, is a clay that existed only briefly at Factory 1, from about the late 1970s to around 1985. Its fired colour falls between qingshuini (清水泥) and hongni (紅泥, red clay). It is a clay of strong character and not suited to large teapots, so most examples are miniatures. Niangao clay is fine and dense in texture, with a sense of weight. After seasoning, its colour turns gentle and moist, and it feels like cream or soft fat to the touch. People love it for this look, like niangao (年糕, New Year rice cake). Depending on whether the kiln temperature was high or low, the clay turns out more purple or more red.
 
 <figure class="full-size">
   <img src="/tea/posts/factory-1-yuan-tiao-teapot-by-zou-shundi/02.webp" alt="Factory 1 Yuan Tiao Teapot by Zou Shundi, view 2" width="1200" height="900" loading="lazy" decoding="async" />
