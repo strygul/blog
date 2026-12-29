@@ -22,10 +22,10 @@ This is an English translation of <a href="https://www.teapotway.com/%e4%b8%89%e
 <b>Period:</b> Late 1980s to early 1990s, White Label period<br />
 <b>Filter:</b> Single hole<br />
 <b>Base seal:</b> 吳小華 (Wu Xiaohua)<br />
-<b>Lid seal:</b> 小華 (Xiao Hua)
+<b>Lid seal:</b> 小華 (Xiaohua)
 </p>
 
-Wu Xiaohua, a woman, was a veteran craftsperson of the Factory 1 era. Among commercial teapots, the Three-Legged Cloud-Shoulder Ru Yi was her speciality. Besides hongni, the pot is also commonly seen in dark green clay (墨綠泥, molü ni), zisha and so on. It was one of the most popular teapots of the White Label period.
+Wu Xiaohua, a woman, was a veteran craftsperson of the Factory 1 era. Among commercial teapots, the Three-Legged Cloud-Shoulder Ru Yi was her speciality. Besides hongni, the pot is also commonly seen in dark green clay (墨綠泥, mo lüni), zisha and so on. It was one of the most popular teapots of the White Label period.
 
 <figure class="full-size">
   <img src="/tea/posts/factory-1-three-legged-cloud-shoulder-ru-yi-teapot-by-wu-xiaohua/02.webp" alt="Factory 1 Three-Legged Cloud-Shoulder Ru Yi Teapot by Wu Xiaohua, view 2" width="700" height="469" loading="lazy" decoding="async" />
@@ -39,11 +39,11 @@ Wu Xiaohua, a woman, was a veteran craftsperson of the Factory 1 era. Among comm
   <img src="/tea/posts/factory-1-three-legged-cloud-shoulder-ru-yi-teapot-by-wu-xiaohua/04.webp" alt="Factory 1 Three-Legged Cloud-Shoulder Ru Yi Teapot by Wu Xiaohua, view 4" width="700" height="469" loading="lazy" decoding="async" />
 </figure>
 
-Below: the lid seal, 小華 (Xiao Hua).
+Below: the lid seal, 小華 (Xiaohua).
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-three-legged-cloud-shoulder-ru-yi-teapot-by-wu-xiaohua/05.webp" alt="Lid seal: Xiao Hua" width="700" height="469" loading="lazy" decoding="async" />
-  <figcaption>Lid seal: Xiao Hua</figcaption>
+  <img src="/tea/posts/factory-1-three-legged-cloud-shoulder-ru-yi-teapot-by-wu-xiaohua/05.webp" alt="Lid seal: Xiaohua" width="700" height="469" loading="lazy" decoding="async" />
+  <figcaption>Lid seal: Xiaohua</figcaption>
 </figure>
 
 Below: the base seal, 吳小華 (Wu Xiaohua).
