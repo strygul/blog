@@ -27,7 +27,7 @@ This is an English translation of <a href="https://www.teapotway.com/%e7%b4%ab%e
 <b>Lid seal:</b> Guoping (國萍)
 </p>
 
-Qin Guoping was a craftswoman at Factory 1 and is now a National-level Craft Artist. She was born in Dingshu in September 1964 and entered the Zisha Craft Factory in 1980, studying under Senior Craft Artists Li Bifang (李碧芳) and Hu Yongcheng (胡永成). In 1994 she went to the ceramic design department of the Central Academy of Arts and Crafts for further study. The commercial teapots she made at Factory 1 are mostly bamboo-themed, such as Square Bamboo (四方竹, Si Fang Zhu), Immortal’s Bamboo (仙竹, Xian Zhu) and Spring Bamboo Shoot.
+Qin Guoping was a craftswoman at Factory 1 and is now a National-level Craft Artist. She was born in Dingshu in September 1964 and entered the Zisha Craft Factory in 1980, studying under Senior Craft Artists Li Bifang (李碧芳) and Hu Yongcheng (胡永成). In 1994 she went to the ceramic design department of the Central Academy of Arts and Crafts for further study. The commercial teapots she made at Factory 1 are mostly bamboo-themed, such as Square Bamboo (四方竹, Si Fang Zhu), Immortal Bamboo (仙竹, Xian Zhu) and Spring Bamboo Shoot.
 
 The Spring Bamboo Shoot teapot has a round, flat body. Its spout and handle are modelled on bamboo joints, and bamboo leaves are laid over the body as decoration. Its main feature is the knob (的子, dizi): the centre of the lid is slightly sunken, cleverly dressed up as a spring bamboo shoot coming out of the ground. It is quite ingenious, and some people therefore call this pot “Spring Bamboo Shoot Breaking the Soil” (春筍出土, Chun Sun Chu Tu). This is another pot of which I have only the photos left to remember it by. I dug them out today, so I took the chance to write it up.
 
