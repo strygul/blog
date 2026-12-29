@@ -29,7 +29,7 @@ This is an English translation of <a href="https://www.teapotway.com/%e5%ae%9c%e
 
 ## About the Potter
 
-Gu Daorong (also Taorong, 桃榮), a man from Yixing, Jiangsu, was born in October 1937. He is a national Researcher-level Senior Craft Artist (正高級工藝美術師, approved in 2012) and a great master of zisha huahuo (naturalistic ware). He learned pottery from his parents from an early age. In 1955 he joined the Yixing Zisha Pottery Production Cooperative (the forerunner of the Zisha Craft Factory), and later received instruction from Zhu Kexin (朱可心), Gu Jingzhou (顧景舟), Jiang Rong (蔣蓉) and others. In 1987 he moved to Zisha Factory 3 to teach apprentices, and in 1992 to Shalong Ceramic Art (砂龍陶藝) to lead its ceramic design and development projects.
+Gu Daorong (also Taorong, 桃榮), a man from Yixing, Jiangsu, was born in October 1937. He is a national Researcher-level Senior Craft Artist (正高級工藝美術師, approved in 2012) and a great master of zisha huahuo (naturalistic ware). He learned pottery from his parents from an early age. In 1955 he joined the Yixing Zisha Pottery Production Cooperative (the forerunner of the Zisha Craft Factory), and later received instruction from Zhu Kexin (朱可心), Gu Jingzhou (顧景舟), Jiang Rong (蔣蓉) and others. In 1987 he moved to Zisha Factory 3 to teach apprentices, and in 1992 to Shalong Taoyi (砂龍陶藝) to lead its ceramic design and development projects.
 
 ## A Closer Look
 
