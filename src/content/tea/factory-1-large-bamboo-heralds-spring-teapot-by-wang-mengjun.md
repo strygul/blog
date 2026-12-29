@@ -16,7 +16,7 @@ This is an English translation of <a href="https://www.teapotway.com/%e7%b4%ab%e
 </div>
 
 <p class="collection-details">
-<b>Name:</b> Large Bamboo Heralds Spring (大竹報春, Da Zhu Bao Chun; also 大報竹, Da Bao Zhu, or 肖罌竹節, Xiao Ying Zhu Jie)<br />
+<b>Name:</b> Large Bamboo Heralds Spring (大竹報春, Da Zhu Bao Chun; also 大報竹, Da Bao Zhu, or 肖罌竹節, Xiao Ying Zhu Jie, “Jar-Shaped Bamboo Joint”)<br />
 <b>Made by:</b> Wang Mengjun (王孟君)<br />
 <b>Clay:</b> Qingshuini (a zini, purple clay)<br />
 <b>Period:</b> Late 1970s<br />
