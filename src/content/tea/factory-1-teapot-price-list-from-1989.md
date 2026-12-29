@@ -91,7 +91,7 @@ In 1989 the average monthly salary in Taiwan was about 24,000 New Taiwan dollars
 | Xie Wei, crab (He Tingchu) | 蟹萎（何挺初） | By negotiation |
 | Five-piece Shuo Yan (Xu Hantang) | 五頭碩豔（徐漢棠） | By negotiation |
 | Yang Kang Fu Shou, “health, fortune and long life” (Ji Yishun) | 養康福壽（季益順） | By negotiation |
-| Five-piece bronze mirror set (Shen Juhua) | 五頭銅鏡（沈巨華） | By negotiation |
+| Five-piece bronze mirror set (Shen Quhua) | 五頭銅鏡（沈巨華） | By negotiation |
 | Shang Zhu Duan, bamboo segment (Ge Mingxian) | 上竹段（葛明仙） | By negotiation |
 | Hui Fang (Wang Yinxian) | 回方（汪寅仙） | By negotiation |
 | Bamboo-string wine set (Lü Yaochen) | 竹串酒具（呂堯臣） | By negotiation |
@@ -129,7 +129,7 @@ In 1989 the average monthly salary in Taiwan was about 24,000 New Taiwan dollars
 | Magnolia | 玉蘭 | 18.90 |
 | Ji Yu (gathered jade) | 集玉 | 37.80 |
 | Magnolia | 玉蘭 | 18.90 |
-| Long Tuan (dragon cake) | 龍團 | 28.40 |
+| Long Tuan (coiled dragon) | 龍團 | 28.40 |
 | Hua Ti, overhead handle (engraved text) | 花提（刻字） | 56.70 |
 | Hua Ti, overhead handle | 花提 | 30.24 |
 | Square Ru Yi (green) | 四方如意（綠） | 34.00 |
@@ -245,7 +245,7 @@ The list gives no figures for the following teapots. Their prices were all to be
 | Square brick, Zhuan Fang (磚方) | Pan Chiping (潘持平) |
 | Water-caltrop flower fairy (菱花仙子), flat Ru Yi Chuan Lu (如意扁傳爐) | Cao Wanfen (曹婉芬) |
 | Water wave (水浪壺) | Wu Qunxiang (吳群祥) |
-| High-footed stripes (高腳條紋) | Shen Juhua (沈巨華) |
+| High-footed stripes (高腳條紋) | Shen Quhua (沈巨華) |
 | Imperial seal, Yu Xi (禦璽) | Lü Yaochen (呂堯臣) |
 
 The section closes with one more priced entry:
