@@ -5,7 +5,7 @@ category:
   - "Tea"
   - "Teapots"
   - "Yixing"
-description: "A 90 ml “82 miniature” from Factory 1, circa 1982: the Little Magic Lamp, purple inside and red outside, with a 思亭 (Si Ting) base mark."
+description: "A 90 ml “1982 miniature” from Factory 1, circa 1982: the Little Magic Lamp, purple inside and red outside, with a 思亭 (Si Ting) base mark."
 heroImage: "../../../public/tea/posts/factory-1-miniature-si-ting-teapot-from-1982/01.webp"
 ---
 
@@ -27,9 +27,9 @@ This is an English translation of <a href="https://www.teapotway.com/%e7%b4%ab%e
 <b>Handle seal:</b> None
 </p>
 
-This small urn-shaped teapot, also called the Little Magic Lamp, belongs to the miniature teapots known as the “82 miniatures” (82小品). It doesn’t hold much, but it is small and exquisite, and one of the pieces many fellow collectors are after. In the book *Hu Yu Ya Ji* (壺鈺雅集) it is called the “Yao Yuan Shuiping” (腰圓水平壺, “oval Shuiping”).
+This small urn-shaped teapot, also called the Little Magic Lamp, belongs to the miniature teapots known as the “1982 miniatures” (82小品). It doesn’t hold much, but it is small and exquisite, and one of the pieces many fellow collectors are after. In the book *Hu Yu Ya Ji* (壺鈺雅集) it is called the “Yao Yuan Shuiping” (腰圓水平壺, “oval Shuiping”).
 
-The “82 miniatures” are the small teapots made at Factory 1 around 1982, mostly holding somewhere around 100 ml. The teapots may be small, but the workmanship is exquisite. Miniature teapots are harder to make than medium-sized ones, so most were made by veteran craftspeople, and you can see from the teapots themselves that their skill was out of the ordinary.
+The “1982 miniatures” are the small teapots made at Factory 1 around 1982, mostly holding somewhere around 100 ml. The teapots may be small, but the workmanship is exquisite. Miniature teapots are harder to make than medium-sized ones, so most were made by veteran craftspeople, and you can see from the teapots themselves that their skill was out of the ordinary.
 
 Lately I have become quite fond of these miniatures, and have had the teapot luck to acquire some. Only, sometimes I also sigh… it’s one thing to come across them, another to be able to afford them~ There was another one, a Half Egg (半邊卵) with a Yun Gong (允公) seal, that I had to let go because the price was too high…
 
