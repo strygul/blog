@@ -28,7 +28,7 @@ This is an English translation of <a href="https://www.teapotway.com/%e6%a2%85%e
 <b>Lid seal:</b> 金華 (Jinhua)
 </p>
 
-Zhou Jinhua, a woman born in Yixing, Jiangsu, in 1974, is the younger sister of the national-level Senior Craft Artist Zhou Zhongjun (周忠軍) and is skilled at huahuo (花貨, naturalistic ware). She joined Factory 1 around 1990 and became a pupil of the Researcher-level Senior Craft Artist Chu Jiquan (儲集泉). Between 1996 and 1998 she began making studio teapots distributed by Tian Di Fang Yuan (天地方圓). She is now a national-level Senior Craft Artist herself.
+Zhou Jinhua, a woman born in Yixing, Jiangsu, in 1974, is the younger sister of the national-level Senior Craft Artist Zhou Zhongjun (周忠軍) and is skilled at huahuo (花貨, naturalistic ware). She joined Factory 1 around 1990 and became a pupil of the Researcher-level Senior Craft Artist Chu Jiquan (儲集泉). Between 1996 and 1998 she began making master teapots distributed by Tiandi Fangyuan (天地方圓). She is now a national-level Senior Craft Artist herself.
 
 <figure class="full-size">
   <img src="/tea/posts/factory-1-plum-blossom-heralds-spring-teapot-by-zhou-jinhua/02.webp" alt="Factory 1 Plum Blossom Heralds Spring Teapot by Zhou Jinhua, view 2" width="1200" height="805" loading="lazy" decoding="async" />
