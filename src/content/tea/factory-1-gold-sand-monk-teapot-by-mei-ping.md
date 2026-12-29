@@ -1,5 +1,5 @@
 ---
-title: "Factory 1 Gold-Sand Monk Teapot by Mei Ping"
+title: "Factory 1 Gold-Sand Monk Teapot by Meiping"
 pubDate: "2018-01-11"
 category:
   - "Tea"
@@ -27,22 +27,22 @@ This is an English translation of <a href="https://www.teapotway.com/%e7%b4%ab%e
 <b>Lid seal:</b> 美萍 (Meiping)
 </p>
 
-The Gold-Sand Monk takes its name from the monk of Jinsha Temple (金沙寺, “Golden Sand Temple”) in *Yangxian Minghu Xi* (陽羨茗壺系, an account of the teapots of Yangxian), written by Zhou Gaoqi (周高起), a man of letters from Jiangyin in the late Ming. The text reads: “The Beginning. The monk of Jinsha Temple: so long ago that his name is lost. I have heard from potting families that the monk was a quiet man of refined ways, who was used to spending time with the makers of vats and jars. He took fine clay in his hands, washed and refined it, kneaded and built it into a body, rounded it true, and hollowed it out. Then he added a mouth, handle, lid and knob, and had it fired in the potters’ kiln. And so people passed it on and used it.”
+The Gold-Sand Monk takes its name from the monk of Jinsha Temple (金沙寺, “Golden Sand Temple”) in *Yangxian Minghu Xi* (陽羨茗壺系, an account of the teapots of Yangxian), written by Zhou Gaoqi (周高起), a man of letters from Jiangyin in the late Ming. The text reads: “The Beginning. The monk of Jinsha Temple: so long ago that his name is lost. I have heard from potting families that the monk was a quiet man of refined ways, who was used to spending time with the makers of vats and jars. He took fine clay in his hands, washed and refined it, kneaded and built it into a body, rounded it true, and hollowed it out. Then he added a spout, handle, lid and knob, and had it fired in the potters’ kiln. And so people passed it on and used it.”
 
 Nobody knows who created this shape. It is a plain, undecorated form, with a short spout, an ear-shaped handle, a round body and a lid like a little bamboo hat, and it pours straight and clean. Factory 1’s use of sand-tempered clay for this pot was inspired. This one is stamped 金砂僧 (Jin Sha Seng) and was made around the mid-1980s. Inside the lid and below the handle it is stamped 美萍 (Meiping). Among Factory 1’s potters, both Lü Meiping and Xu Meiping studied under Shen Quhua (沈蘧華, also written 沈巨華) at the same time, and they shared this same small seal, so there is no way to be sure which of them made it.
 
 I really like this shape and the way it pours. It is simple and generous, with a strong pour and just the right size. Add Factory 1’s sand-tempered clay, and after some seasoning it’s impossible to put down.
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-gold-sand-monk-teapot-by-mei-ping/02.webp" alt="Factory 1 Gold-Sand Monk Teapot by Mei Ping, view 2" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-gold-sand-monk-teapot-by-mei-ping/02.webp" alt="Factory 1 Gold-Sand Monk Teapot by Meiping, view 2" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-gold-sand-monk-teapot-by-mei-ping/03.webp" alt="Factory 1 Gold-Sand Monk Teapot by Mei Ping, view 3" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-gold-sand-monk-teapot-by-mei-ping/03.webp" alt="Factory 1 Gold-Sand Monk Teapot by Meiping, view 3" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-gold-sand-monk-teapot-by-mei-ping/04.webp" alt="Factory 1 Gold-Sand Monk Teapot by Mei Ping, view 4" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-gold-sand-monk-teapot-by-mei-ping/04.webp" alt="Factory 1 Gold-Sand Monk Teapot by Meiping, view 4" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 The technique and feel of the lid’s interior, with the seal 美萍 (Meiping).
