@@ -19,7 +19,7 @@ This is an English translation of <a href="https://www.teapotway.com/%e7%b4%ab%e
 <b>Name:</b> Small Han Jun (小漢君, Xiao Han Jun)<br />
 <b>Made by:</b> Zhang Gengdi (張庚娣)<br />
 <b>Clay:</b> Red zisha qingshuini (紅清水泥)<br />
-<b>Period:</b> 1962 (Ren Yin year, 壬寅年)<br />
+<b>Period:</b> 1962 (renyin year, 壬寅年)<br />
 <b>Filter:</b> Net filter<br />
 <b>Capacity:</b> About 280 ml<br />
 <b>Lid seal:</b> None<br />
@@ -33,7 +33,7 @@ Zhang Gengdi, female, was born in Shushan in 1945, the daughter of the veteran z
 
 ## A Closer Look
 
-The Han Jun is a traditional zisha teapot shape, produced at the Zisha Craft Factory mainly before the 1980s, in two sizes, large and small. This is a Small Han Jun made in 1962. The way the body and the inside of the lid were worked shows that it was made fully by hand in the traditional manner, and its body is fuller and more rounded. The engraving reads “A lovely lady has always been like a lovely tea; autumn, Ren Yin year” (從來佳人似佳茗 壬寅秋). Its wording and style have more of a flavour carried over from the 1950s, clearly different from the engraving style after the Cultural Revolution.
+The Han Jun is a traditional zisha teapot shape, produced at the Zisha Craft Factory mainly before the 1980s, in two sizes, large and small. This is a Small Han Jun made in 1962. The way the body and the inside of the lid were worked shows that it was made fully by hand in the traditional manner, and its body is fuller and more rounded. The engraving reads “A lovely lady has always been like a lovely tea; autumn, renyin year” (從來佳人似佳茗 壬寅秋). Its wording and style have more of a flavour carried over from the 1950s, clearly different from the engraving style after the Cultural Revolution.
 
 <figure class="full-size">
   <img src="/tea/posts/factory-1-small-han-jun-teapot-by-zhang-gengdi/02.webp" alt="Factory 1 Small Han Jun Teapot by Zhang Gengdi, view 2" width="1200" height="900" loading="lazy" decoding="async" />
