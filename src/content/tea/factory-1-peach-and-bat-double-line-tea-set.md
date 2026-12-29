@@ -1,5 +1,5 @@
 ---
-title: "Factory 1 Peach and Bat Double-Line Tea Set"
+title: "Factory 1 Peach and Bat Double-Line Tea Vessel"
 pubDate: "2023-06-21"
 category:
   - "Tea"
@@ -36,15 +36,15 @@ I’d suggest using a handleless shape like this for teas that don’t need stee
 I got this pot about two years ago, covered in tea stains and limescale. Only after cleaning it did I discover that it had chips and old repairs in several places. My heart sank at the sight, and all I could do was put it somewhere out of the way: out of sight, out of mind, to spare myself the pain. Later I learned that a good friend’s wife was studying kintsugi (金鐥, repair with gold), and I immediately thought of this pot. Its chance of rebirth had come! My friend also agreed to let their wife practise on it, free of charge. I’m truly moved to tears of gratitude, and I say thank you on the pot’s behalf!
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-peach-and-bat-double-line-tea-set/02.webp" alt="Factory 1 Peach and Bat Double-Line Tea Set, view 2" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-peach-and-bat-double-line-tea-set/02.webp" alt="Factory 1 Peach and Bat Double-Line Tea Vessel, view 2" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-peach-and-bat-double-line-tea-set/03.webp" alt="Factory 1 Peach and Bat Double-Line Tea Set, view 3" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-peach-and-bat-double-line-tea-set/03.webp" alt="Factory 1 Peach and Bat Double-Line Tea Vessel, view 3" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="full-size">
-  <img src="/tea/posts/factory-1-peach-and-bat-double-line-tea-set/04.webp" alt="Factory 1 Peach and Bat Double-Line Tea Set, view 4" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/tea/posts/factory-1-peach-and-bat-double-line-tea-set/04.webp" alt="Factory 1 Peach and Bat Double-Line Tea Vessel, view 4" width="1200" height="900" loading="lazy" decoding="async" />
 </figure>
 
 The biggest chip on this pot.
